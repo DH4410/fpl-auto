@@ -328,6 +328,13 @@
       "name": "Bogle",
       "reason": "Suspended until 5 Dec",
       "priority": 1.0
+    },
+    {
+      "action": "transfer_out",
+      "element": 504,
+      "name": "Vuskovic",
+      "reason": "Ankle injury - 75% chance of playing",
+      "priority": 1.0
     }
   ]
 }
