@@ -1,35 +1,35 @@
 {
   "last_analyzed_gw": 11,
-  "last_simulated_gw": 12,
+  "last_simulated_gw": 13,
   "last_executed_gw": 12,
   "approved_plan": {
-    "gw": 12,
+    "gw": 13,
     "approved_transfers": [
       {
-        "element_in": 366,
-        "name_in": "Wirtz",
-        "purchase_price": 74,
-        "element_out": 53,
-        "name_out": "Manzambi",
-        "selling_price": 60,
-        "position": 3
+        "element_in": 334,
+        "name_in": "Muharemovi\u0107",
+        "purchase_price": 52,
+        "element_out": 330,
+        "name_out": "Bogle",
+        "selling_price": 47,
+        "position": 2
       }
     ],
     "approved_chip": null,
-    "expected_net_gain": 12.69,
-    "expected_gross_gain": 12.69,
+    "expected_net_gain": 33.97,
+    "expected_gross_gain": 33.97,
     "hit_count": 0,
     "captain": {
-      "element": 183,
-      "name": "Rudoni",
-      "xpts": 7.01
-    },
-    "vice": {
       "element": 366,
       "name": "Wirtz",
-      "xpts": 6.08
+      "xpts": 6.02
     },
-    "reasoning": "Planner proposes 1 transfer(s) worth +12.69 xPts gross over 6 GWs (+12.69 net of 0 hit(s)).",
+    "vice": {
+      "element": 334,
+      "name": "Muharemovi\u0107",
+      "xpts": 6.03
+    },
+    "reasoning": "Planner proposes 1 transfer(s) worth +33.97 xPts gross over 6 GWs (+33.97 net of 0 hit(s)). NOTE: Vuskovic is flagged urgent (Ankle injury - 75% chance of playing) but the optimiser kept them \u2014 benched or judged still worth holding.",
     "transfer_plan_kind": "ordinary_no_hit_counterfactual",
     "execution_plan_version": 4,
     "model_health": {
@@ -61,49 +61,49 @@
         "is_vice_captain": false
       },
       {
-        "element": 115,
+        "element": 334,
         "position": 4,
         "is_captain": false,
-        "is_vice_captain": false
+        "is_vice_captain": true
       },
       {
-        "element": 504,
+        "element": 124,
         "position": 5,
         "is_captain": false,
         "is_vice_captain": false
       },
       {
-        "element": 124,
+        "element": 183,
         "position": 6,
         "is_captain": false,
         "is_vice_captain": false
       },
       {
-        "element": 183,
-        "position": 7,
-        "is_captain": true,
-        "is_vice_captain": false
-      },
-      {
         "element": 286,
-        "position": 8,
+        "position": 7,
         "is_captain": false,
         "is_vice_captain": false
       },
       {
         "element": 366,
-        "position": 9,
-        "is_captain": false,
-        "is_vice_captain": true
+        "position": 8,
+        "is_captain": true,
+        "is_vice_captain": false
       },
       {
         "element": 79,
-        "position": 10,
+        "position": 9,
         "is_captain": false,
         "is_vice_captain": false
       },
       {
         "element": 166,
+        "position": 10,
+        "is_captain": false,
+        "is_vice_captain": false
+      },
+      {
+        "element": 411,
         "position": 11,
         "is_captain": false,
         "is_vice_captain": false
@@ -121,13 +121,13 @@
         "is_vice_captain": false
       },
       {
-        "element": 330,
+        "element": 115,
         "position": 14,
         "is_captain": false,
         "is_vice_captain": false
       },
       {
-        "element": 411,
+        "element": 504,
         "position": 15,
         "is_captain": false,
         "is_vice_captain": false
@@ -137,7 +137,6 @@
     "source_squad_signature": [
       4,
       31,
-      53,
       79,
       115,
       124,
@@ -145,6 +144,7 @@
       183,
       286,
       330,
+      366,
       385,
       399,
       411,
@@ -160,7 +160,7 @@
       166,
       183,
       286,
-      330,
+      334,
       366,
       385,
       399,
@@ -188,15 +188,6 @@
         "removed": false
       },
       {
-        "element": 53,
-        "status": "a",
-        "chance_next_round": 100,
-        "news": "",
-        "can_select": true,
-        "can_transact": true,
-        "removed": false
-      },
-      {
         "element": 79,
         "status": "a",
         "chance_next_round": null,
@@ -252,6 +243,15 @@
       },
       {
         "element": 330,
+        "status": "s",
+        "chance_next_round": 0,
+        "news": "Suspended until 5 Dec",
+        "can_select": true,
+        "can_transact": true,
+        "removed": false
+      },
+      {
+        "element": 334,
         "status": "a",
         "chance_next_round": null,
         "news": "",
@@ -297,9 +297,9 @@
       },
       {
         "element": 504,
-        "status": "a",
-        "chance_next_round": null,
-        "news": "",
+        "status": "d",
+        "chance_next_round": 75,
+        "news": "Ankle injury - 75% chance of playing",
         "can_select": true,
         "can_transact": true,
         "removed": false
@@ -314,7 +314,7 @@
         "removed": false
       }
     ],
-    "execute_target_utc": "2026-11-27T16:33:13.445043+00:00"
+    "execute_target_utc": "2026-12-01T15:46:51.177958+00:00"
   },
   "execute_target_utc": null,
   "last_deep_research_gw": 10,

@@ -1,0 +1,40 @@
+{
+  "gw": 13,
+  "approved_transfers": [
+    {
+      "element_in": 334,
+      "name_in": "Muharemovi\u0107",
+      "purchase_price": 52,
+      "element_out": 330,
+      "name_out": "Bogle",
+      "selling_price": 47,
+      "position": 2
+    }
+  ],
+  "approved_chip": null,
+  "expected_net_gain": 33.97,
+  "expected_gross_gain": 33.97,
+  "hit_count": 0,
+  "captain": {
+    "element": 366,
+    "name": "Wirtz",
+    "xpts": 6.02
+  },
+  "vice": {
+    "element": 334,
+    "name": "Muharemovi\u0107",
+    "xpts": 6.03
+  },
+  "reasoning": "Planner proposes 1 transfer(s) worth +33.97 xPts gross over 6 GWs (+33.97 net of 0 hit(s)). NOTE: Vuskovic is flagged urgent (Ankle injury - 75% chance of playing) but the optimiser kept them \u2014 benched or judged still worth holding.",
+  "transfer_plan_kind": "ordinary_no_hit_counterfactual",
+  "execution_plan_version": 4,
+  "model_health": {
+    "loaded": true,
+    "inference_ok": true,
+    "error": null
+  },
+  "requires_replan": false,
+  "wildcard_validation_errors": [],
+  "wildcard_validated": false,
+  "vetoed_element_ids": []
+}
