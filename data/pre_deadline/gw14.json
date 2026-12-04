@@ -1,0 +1,49 @@
+{
+  "gw": 14,
+  "approved_transfers": [
+    {
+      "element_in": 368,
+      "name_in": "Szoboszlai",
+      "purchase_price": 68,
+      "element_out": 286,
+      "name_out": "Belloumi",
+      "selling_price": 51,
+      "position": 3
+    },
+    {
+      "element_in": 480,
+      "name_in": "Gibbs-White",
+      "purchase_price": 79,
+      "element_out": 399,
+      "name_out": "Cherki",
+      "selling_price": 75,
+      "position": 3
+    }
+  ],
+  "approved_chip": null,
+  "expected_net_gain": 19.99,
+  "expected_gross_gain": 19.99,
+  "hit_count": 0,
+  "captain": {
+    "element": 366,
+    "name": "Wirtz",
+    "xpts": 6.8
+  },
+  "vice": {
+    "element": 183,
+    "name": "Rudoni",
+    "xpts": 6.11
+  },
+  "reasoning": "Planner proposes 2 transfer(s) worth +19.99 xPts gross over 6 GWs (+19.99 net of 0 hit(s)). NOTE: Bogle is flagged urgent (5 yellow cards \u2014 1-match suspension.) but the optimiser kept them \u2014 benched or judged still worth holding.",
+  "transfer_plan_kind": "ordinary",
+  "execution_plan_version": 4,
+  "model_health": {
+    "loaded": true,
+    "inference_ok": true,
+    "error": null
+  },
+  "requires_replan": false,
+  "wildcard_validation_errors": [],
+  "wildcard_validated": false,
+  "vetoed_element_ids": []
+}
