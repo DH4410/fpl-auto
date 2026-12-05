@@ -1,5 +1,5 @@
 {
-  "last_analyzed_gw": 12,
+  "last_analyzed_gw": 13,
   "last_simulated_gw": 14,
   "last_executed_gw": 14,
   "approved_plan": {
@@ -339,5 +339,118 @@
   "research_ideas": [],
   "signing_ideas": [],
   "executed_transfers": {},
-  "idea_list": []
+  "idea_list": [
+    {
+      "action": "transfer_out",
+      "element": 330,
+      "name": "Bogle",
+      "reason": "5 yellow cards \u2014 1-match suspension.",
+      "priority": 0.9
+    },
+    {
+      "action": "transfer_in",
+      "element": 60,
+      "name": "Hill",
+      "reason": "Replacement for Bogle: DEF \u00a35.8m, xPts 6.00, GW14 FDR 2.0.",
+      "priority": 0.81
+    },
+    {
+      "action": "transfer_in",
+      "element": 566,
+      "name": "Silva",
+      "reason": "Replacement for Bogle: DEF \u00a35.2m, xPts 4.80, GW14 FDR 2.0.",
+      "priority": 0.81
+    },
+    {
+      "action": "transfer_in",
+      "element": 87,
+      "name": "Ajer",
+      "reason": "Replacement for Bogle: DEF \u00a34.6m, xPts 4.80, GW14 FDR 4.0.",
+      "priority": 0.81
+    },
+    {
+      "action": "transfer_out",
+      "element": 31,
+      "name": "Konsa",
+      "reason": "Scored 0 vs 3.8 expected in GW13 (delta -3.8).",
+      "priority": 0.191
+    },
+    {
+      "action": "transfer_in",
+      "element": 60,
+      "name": "Hill",
+      "reason": "Replacement for Konsa: DEF \u00a35.8m, xPts 6.00, GW14 FDR 2.0.",
+      "priority": 0.172
+    },
+    {
+      "action": "transfer_in",
+      "element": 566,
+      "name": "Silva",
+      "reason": "Replacement for Konsa: DEF \u00a35.2m, xPts 4.80, GW14 FDR 2.0.",
+      "priority": 0.172
+    },
+    {
+      "action": "transfer_in",
+      "element": 87,
+      "name": "Ajer",
+      "reason": "Replacement for Konsa: DEF \u00a34.6m, xPts 4.80, GW14 FDR 4.0.",
+      "priority": 0.172
+    },
+    {
+      "action": "transfer_out",
+      "element": 399,
+      "name": "Cherki",
+      "reason": "Scored 0 vs 3.4 expected in GW13 (delta -3.4).",
+      "priority": 0.17
+    },
+    {
+      "action": "transfer_out",
+      "element": 385,
+      "name": "Trafford",
+      "reason": "Scored 1 vs 4.3 expected in GW13 (delta -3.4).",
+      "priority": 0.168
+    },
+    {
+      "action": "transfer_in",
+      "element": 453,
+      "name": "Barnes",
+      "reason": "Replacement for Cherki: MID \u00a36.3m, xPts 6.60, GW14 FDR 2.0.",
+      "priority": 0.153
+    },
+    {
+      "action": "transfer_in",
+      "element": 368,
+      "name": "Szoboszlai",
+      "reason": "Replacement for Cherki: MID \u00a36.8m, xPts 5.80, GW14 FDR 4.0.",
+      "priority": 0.153
+    },
+    {
+      "action": "transfer_in",
+      "element": 52,
+      "name": "Alysson",
+      "reason": "Replacement for Cherki: MID \u00a35.0m, xPts 5.40, GW14 FDR 2.0.",
+      "priority": 0.153
+    },
+    {
+      "action": "transfer_in",
+      "element": 529,
+      "name": "Roefs",
+      "reason": "Replacement for Trafford: GKP \u00a34.8m, xPts 4.60, GW14 FDR 3.0.",
+      "priority": 0.151
+    },
+    {
+      "action": "transfer_in",
+      "element": 109,
+      "name": "Verbruggen",
+      "reason": "Replacement for Trafford: GKP \u00a34.8m, xPts 4.00, GW14 FDR 2.0.",
+      "priority": 0.151
+    },
+    {
+      "action": "transfer_in",
+      "element": 57,
+      "name": "Petrovi\u0107",
+      "reason": "Replacement for Trafford: GKP \u00a34.5m, xPts 3.40, GW14 FDR 2.0.",
+      "priority": 0.151
+    }
+  ]
 }
