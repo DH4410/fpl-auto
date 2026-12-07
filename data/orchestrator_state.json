@@ -1,5 +1,5 @@
 {
-  "last_analyzed_gw": 13,
+  "last_analyzed_gw": 14,
   "last_simulated_gw": 14,
   "last_executed_gw": 14,
   "approved_plan": {
@@ -335,8 +335,44 @@
     "execute_target_utc": "2026-12-04T23:51:41.851367+00:00"
   },
   "execute_target_utc": null,
-  "last_deep_research_gw": 12,
-  "research_ideas": [],
+  "last_deep_research_gw": 14,
+  "research_ideas": [
+    {
+      "action": "transfer_in",
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "reason": "Top-100 smart money: 9/10 managers hold (90%), ep_next 7.8",
+      "priority": 0.4
+    },
+    {
+      "action": "transfer_in",
+      "element": 566,
+      "name": "Silva",
+      "reason": "Top-100 smart money: 7/10 managers hold (70%), ep_next 5.0",
+      "priority": 0.4
+    },
+    {
+      "action": "transfer_out",
+      "element": 31,
+      "name": "Konsa",
+      "reason": "Top-100 avoid: ep_next only 2.6, 21.8% overall ownership \u2014 likely liability",
+      "priority": 0.3
+    },
+    {
+      "action": "transfer_out",
+      "element": 330,
+      "name": "Bogle",
+      "reason": "Top-100 avoid: ep_next only 2.8, 11.8% overall ownership \u2014 likely liability",
+      "priority": 0.3
+    },
+    {
+      "action": "transfer_out",
+      "element": 166,
+      "name": "N.Jackson",
+      "reason": "Top-100 avoid: ep_next only 3.6, 33.4% overall ownership \u2014 likely liability",
+      "priority": 0.3
+    }
+  ],
   "signing_ideas": [],
   "executed_transfers": {},
   "idea_list": [
@@ -349,108 +385,80 @@
     },
     {
       "action": "transfer_in",
-      "element": 60,
-      "name": "Hill",
-      "reason": "Replacement for Bogle: DEF \u00a35.8m, xPts 6.00, GW14 FDR 2.0.",
+      "element": 533,
+      "name": "Mukiele",
+      "reason": "Replacement for Bogle: DEF \u00a35.3m, xPts 6.00, GW15 FDR 3.0.",
       "priority": 0.81
-    },
-    {
-      "action": "transfer_in",
-      "element": 566,
-      "name": "Silva",
-      "reason": "Replacement for Bogle: DEF \u00a35.2m, xPts 4.80, GW14 FDR 2.0.",
-      "priority": 0.81
-    },
-    {
-      "action": "transfer_in",
-      "element": 87,
-      "name": "Ajer",
-      "reason": "Replacement for Bogle: DEF \u00a34.6m, xPts 4.80, GW14 FDR 4.0.",
-      "priority": 0.81
-    },
-    {
-      "action": "transfer_out",
-      "element": 31,
-      "name": "Konsa",
-      "reason": "Scored 0 vs 3.8 expected in GW13 (delta -3.8).",
-      "priority": 0.191
     },
     {
       "action": "transfer_in",
       "element": 60,
       "name": "Hill",
-      "reason": "Replacement for Konsa: DEF \u00a35.8m, xPts 6.00, GW14 FDR 2.0.",
-      "priority": 0.172
+      "reason": "Replacement for Bogle: DEF \u00a35.8m, xPts 6.20, GW15 FDR 5.0.",
+      "priority": 0.81
     },
     {
       "action": "transfer_in",
-      "element": 566,
-      "name": "Silva",
-      "reason": "Replacement for Konsa: DEF \u00a35.2m, xPts 4.80, GW14 FDR 2.0.",
-      "priority": 0.172
-    },
-    {
-      "action": "transfer_in",
-      "element": 87,
-      "name": "Ajer",
-      "reason": "Replacement for Konsa: DEF \u00a34.6m, xPts 4.80, GW14 FDR 4.0.",
-      "priority": 0.172
+      "element": 534,
+      "name": "Hume",
+      "reason": "Replacement for Bogle: DEF \u00a34.1m, xPts 5.80, GW15 FDR 3.0.",
+      "priority": 0.81
     },
     {
       "action": "transfer_out",
-      "element": 399,
-      "name": "Cherki",
-      "reason": "Scored 0 vs 3.4 expected in GW13 (delta -3.4).",
-      "priority": 0.17
-    },
-    {
-      "action": "transfer_out",
-      "element": 385,
-      "name": "Trafford",
-      "reason": "Scored 1 vs 4.3 expected in GW13 (delta -3.4).",
-      "priority": 0.168
+      "element": 366,
+      "name": "Wirtz",
+      "reason": "Scored 2 vs 6.8 expected in GW14 (delta -4.8).",
+      "priority": 0.24
     },
     {
       "action": "transfer_in",
       "element": 453,
       "name": "Barnes",
-      "reason": "Replacement for Cherki: MID \u00a36.3m, xPts 6.60, GW14 FDR 2.0.",
-      "priority": 0.153
-    },
-    {
-      "action": "transfer_in",
-      "element": 368,
-      "name": "Szoboszlai",
-      "reason": "Replacement for Cherki: MID \u00a36.8m, xPts 5.80, GW14 FDR 4.0.",
-      "priority": 0.153
+      "reason": "Replacement for Wirtz: MID \u00a36.4m, xPts 7.00, GW15 FDR 2.0.",
+      "priority": 0.216
     },
     {
       "action": "transfer_in",
       "element": 52,
       "name": "Alysson",
-      "reason": "Replacement for Cherki: MID \u00a35.0m, xPts 5.40, GW14 FDR 2.0.",
-      "priority": 0.153
+      "reason": "Replacement for Wirtz: MID \u00a35.0m, xPts 6.60, GW15 FDR 2.0.",
+      "priority": 0.216
     },
     {
       "action": "transfer_in",
-      "element": 529,
-      "name": "Roefs",
-      "reason": "Replacement for Trafford: GKP \u00a34.8m, xPts 4.60, GW14 FDR 3.0.",
-      "priority": 0.151
+      "element": 95,
+      "name": "O.Dango",
+      "reason": "Replacement for Wirtz: MID \u00a36.2m, xPts 6.00, GW15 FDR 3.0.",
+      "priority": 0.216
+    },
+    {
+      "action": "transfer_out",
+      "element": 368,
+      "name": "Szoboszlai",
+      "reason": "Scored 2 vs 5.2 expected in GW14 (delta -3.2).",
+      "priority": 0.162
     },
     {
       "action": "transfer_in",
-      "element": 109,
-      "name": "Verbruggen",
-      "reason": "Replacement for Trafford: GKP \u00a34.8m, xPts 4.00, GW14 FDR 2.0.",
-      "priority": 0.151
+      "element": 453,
+      "name": "Barnes",
+      "reason": "Replacement for Szoboszlai: MID \u00a36.4m, xPts 7.00, GW15 FDR 2.0.",
+      "priority": 0.146
     },
     {
       "action": "transfer_in",
-      "element": 57,
-      "name": "Petrovi\u0107",
-      "reason": "Replacement for Trafford: GKP \u00a34.5m, xPts 3.40, GW14 FDR 2.0.",
-      "priority": 0.151
+      "element": 52,
+      "name": "Alysson",
+      "reason": "Replacement for Szoboszlai: MID \u00a35.0m, xPts 6.60, GW15 FDR 2.0.",
+      "priority": 0.146
+    },
+    {
+      "action": "transfer_in",
+      "element": 95,
+      "name": "O.Dango",
+      "reason": "Replacement for Szoboszlai: MID \u00a36.2m, xPts 6.00, GW15 FDR 3.0.",
+      "priority": 0.146
     }
   ]
 }

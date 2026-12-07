@@ -1,0 +1,2371 @@
+{
+  "gw": 14,
+  "league_id": 314,
+  "n_standings": 100,
+  "n_picks_sampled": 10,
+  "standings": [
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/12412/1c5831db-b37f-4e24-a88c-8b64309da941.png",
+      "entry": 54837,
+      "entry_name": "Michael's Team",
+      "event_total": 72,
+      "last_rank": 4,
+      "player_name": "Michael Roberts",
+      "rank": 1,
+      "rank_sort": 1,
+      "total": 1028
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/5454446/7b73c57a-3a32-4228-b777-e9298b93a759.png",
+      "entry": 5454446,
+      "entry_name": "Good, Bad, & Bruno",
+      "event_total": 79,
+      "last_rank": 10,
+      "player_name": "Abd El Rahman Kassem",
+      "rank": 2,
+      "rank_sort": 2,
+      "total": 1023
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/117350/3f033940-224b-4e18-ba22-5cdcd172e680.png",
+      "entry": 7563,
+      "entry_name": "Tayamada-san",
+      "event_total": 89,
+      "last_rank": 62,
+      "player_name": "Siraphob Tongrubkaew",
+      "rank": 3,
+      "rank_sort": 3,
+      "total": 1020
+    },
+    {
+      "club_badge_src": null,
+      "entry": 799349,
+      "entry_name": "The Tonali Files",
+      "event_total": 44,
+      "last_rank": 1,
+      "player_name": "Gian Boyes",
+      "rank": 4,
+      "rank_sort": 4,
+      "total": 1017
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/504096/e23b21e6-558a-4c29-8561-357cefc637e5.png",
+      "entry": 42821,
+      "entry_name": "FPL VAN DE HECKE",
+      "event_total": 88,
+      "last_rank": 97,
+      "player_name": "Oliver Heiestad",
+      "rank": 5,
+      "rank_sort": 5,
+      "total": 1015
+    },
+    {
+      "club_badge_src": null,
+      "entry": 245325,
+      "entry_name": "Wheaton Terriers",
+      "event_total": 67,
+      "last_rank": 8,
+      "player_name": "Tom Wheaton",
+      "rank": 6,
+      "rank_sort": 6,
+      "total": 1011
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/1475036/8efb3d8a-9852-48ce-9081-808fdc7a4f0a.png",
+      "entry": 1475036,
+      "entry_name": "Tros\u00dfard Challenge",
+      "event_total": 72,
+      "last_rank": 23,
+      "player_name": "Ege Bayraktaroglu",
+      "rank": 7,
+      "rank_sort": 7,
+      "total": 1011
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/2953815/c6c8173f-0bc5-4fb2-a04e-6ea77a06c400.png",
+      "entry": 2953815,
+      "entry_name": "Albion16",
+      "event_total": 46,
+      "last_rank": 2,
+      "player_name": "Albion Latifi",
+      "rank": 8,
+      "rank_sort": 8,
+      "total": 1009
+    },
+    {
+      "club_badge_src": null,
+      "entry": 38834,
+      "entry_name": "class on grass",
+      "event_total": 74,
+      "last_rank": 41,
+      "player_name": "Matthew Munnings",
+      "rank": 9,
+      "rank_sort": 9,
+      "total": 1008
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/5786713/9f9c0200-0d50-416c-8f9c-a041ed5bb359.png",
+      "entry": 8568048,
+      "entry_name": "CunhaBelieveIt!",
+      "event_total": 68,
+      "last_rank": 20,
+      "player_name": "Stephen Ball",
+      "rank": 10,
+      "rank_sort": 10,
+      "total": 1008
+    },
+    {
+      "club_badge_src": null,
+      "entry": 433296,
+      "entry_name": "K\u00e5lhovederne",
+      "event_total": 76,
+      "last_rank": 60,
+      "player_name": "Christian Lemming",
+      "rank": 11,
+      "rank_sort": 11,
+      "total": 1007
+    },
+    {
+      "club_badge_src": null,
+      "entry": 1483758,
+      "entry_name": "Lachlan's Team",
+      "event_total": 73,
+      "last_rank": 37,
+      "player_name": "Lachlan Murray",
+      "rank": 11,
+      "rank_sort": 12,
+      "total": 1007
+    },
+    {
+      "club_badge_src": null,
+      "entry": 1014738,
+      "entry_name": "Ruthless Cannons",
+      "event_total": 54,
+      "last_rank": 5,
+      "player_name": "Dieter Losch",
+      "rank": 13,
+      "rank_sort": 13,
+      "total": 1007
+    },
+    {
+      "club_badge_src": null,
+      "entry": 661476,
+      "entry_name": "Estupinan Legends",
+      "event_total": 71,
+      "last_rank": 45,
+      "player_name": "Tymothy Sarrell",
+      "rank": 14,
+      "rank_sort": 14,
+      "total": 1004
+    },
+    {
+      "club_badge_src": null,
+      "entry": 899794,
+      "entry_name": "Sacred Rebels Town",
+      "event_total": 68,
+      "last_rank": 30,
+      "player_name": "Cassius Tobia",
+      "rank": 14,
+      "rank_sort": 15,
+      "total": 1004
+    },
+    {
+      "club_badge_src": null,
+      "entry": 8377701,
+      "entry_name": "T-TOP",
+      "event_total": 82,
+      "last_rank": 154,
+      "player_name": "Q7cv -",
+      "rank": 16,
+      "rank_sort": 16,
+      "total": 1004
+    },
+    {
+      "club_badge_src": null,
+      "entry": 6487823,
+      "entry_name": "Hmhm2027",
+      "event_total": 64,
+      "last_rank": 24,
+      "player_name": "Amin Amin",
+      "rank": 17,
+      "rank_sort": 17,
+      "total": 1003
+    },
+    {
+      "club_badge_src": null,
+      "entry": 6530,
+      "entry_name": "Albin's Team",
+      "event_total": 81,
+      "last_rank": 155,
+      "player_name": "Albin T\u00f6llborg",
+      "rank": 18,
+      "rank_sort": 18,
+      "total": 1003
+    },
+    {
+      "club_badge_src": null,
+      "entry": 4153423,
+      "entry_name": "LeWin",
+      "event_total": 61,
+      "last_rank": 19,
+      "player_name": "Ivan Gribov",
+      "rank": 19,
+      "rank_sort": 19,
+      "total": 1001
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/774358/6621a31b-a7e0-4c12-a7e6-4c09b9710ffa.png",
+      "entry": 774358,
+      "entry_name": "Brewdogs Ballers",
+      "event_total": 69,
+      "last_rank": 55,
+      "player_name": "Tom Brewer",
+      "rank": 20,
+      "rank_sort": 20,
+      "total": 1001
+    },
+    {
+      "club_badge_src": null,
+      "entry": 1941531,
+      "entry_name": "Steady Orang Kita",
+      "event_total": 74,
+      "last_rank": 106,
+      "player_name": "FPL LEGEND",
+      "rank": 21,
+      "rank_sort": 21,
+      "total": 1000
+    },
+    {
+      "club_badge_src": null,
+      "entry": 2759830,
+      "entry_name": "HBK",
+      "event_total": 66,
+      "last_rank": 37,
+      "player_name": "Axel Gunnarsson",
+      "rank": 21,
+      "rank_sort": 22,
+      "total": 1000
+    },
+    {
+      "club_badge_src": null,
+      "entry": 426058,
+      "entry_name": "amar koen",
+      "event_total": 62,
+      "last_rank": 27,
+      "player_name": "Amar Mohamed Salih",
+      "rank": 23,
+      "rank_sort": 23,
+      "total": 999
+    },
+    {
+      "club_badge_src": null,
+      "entry": 695378,
+      "entry_name": "Top VH",
+      "event_total": 66,
+      "last_rank": 48,
+      "player_name": "Vittawat Hokittikul",
+      "rank": 23,
+      "rank_sort": 24,
+      "total": 999
+    },
+    {
+      "club_badge_src": null,
+      "entry": 966490,
+      "entry_name": "Mancos FC",
+      "event_total": 71,
+      "last_rank": 96,
+      "player_name": "Sergio Rodrigues",
+      "rank": 25,
+      "rank_sort": 25,
+      "total": 998
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/3338716/23b6335d-1535-443c-a572-bab27693ad25.png",
+      "entry": 3338716,
+      "entry_name": "Massive Attack",
+      "event_total": 64,
+      "last_rank": 37,
+      "player_name": "Rob Petrie",
+      "rank": 25,
+      "rank_sort": 26,
+      "total": 998
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/2457043/ede36b90-f2d8-453a-9d2b-da83c81180fd.png",
+      "entry": 420555,
+      "entry_name": "Fraggle Rock FC",
+      "event_total": 71,
+      "last_rank": 100,
+      "player_name": "Martin Goode",
+      "rank": 27,
+      "rank_sort": 27,
+      "total": 998
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/895045/a4866ea0-c5ad-47d3-9620-a3e3ef491279.png",
+      "entry": 895045,
+      "entry_name": "Jake Crow Sliced Jam",
+      "event_total": 68,
+      "last_rank": 65,
+      "player_name": "Jasper Selvaraj",
+      "rank": 27,
+      "rank_sort": 28,
+      "total": 998
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/65908/d2a3d1a4-6772-4e99-bee1-e4da890ae97c.png",
+      "entry": 964454,
+      "entry_name": "Sibnica United",
+      "event_total": 71,
+      "last_rank": 107,
+      "player_name": "Ivan Stanisavljevic",
+      "rank": 29,
+      "rank_sort": 29,
+      "total": 997
+    },
+    {
+      "club_badge_src": null,
+      "entry": 129802,
+      "entry_name": "iwithtuchel",
+      "event_total": 81,
+      "last_rank": 272,
+      "player_name": "nawaf alhusaynan",
+      "rank": 30,
+      "rank_sort": 30,
+      "total": 997
+    },
+    {
+      "club_badge_src": null,
+      "entry": 3785270,
+      "entry_name": "\u0639\u0645\u0631\u0627\u0646 \u0631\u0634\u06cc\u062f \u0631\u0633\u0648\u0644 \u0645\u062d\u0645\u062f",
+      "event_total": 61,
+      "last_rank": 31,
+      "player_name": "jujar Gawra",
+      "rank": 31,
+      "rank_sort": 31,
+      "total": 997
+    },
+    {
+      "club_badge_src": null,
+      "entry": 2721176,
+      "entry_name": "Unge spillere",
+      "event_total": 67,
+      "last_rank": 72,
+      "player_name": "Ola Eikill Veflen",
+      "rank": 32,
+      "rank_sort": 32,
+      "total": 996
+    },
+    {
+      "club_badge_src": null,
+      "entry": 77072,
+      "entry_name": "Bone crusher of Gram",
+      "event_total": 90,
+      "last_rank": 779,
+      "player_name": "Mads Svart",
+      "rank": 33,
+      "rank_sort": 33,
+      "total": 996
+    },
+    {
+      "club_badge_src": null,
+      "entry": 54864,
+      "entry_name": "Bravehearts FC",
+      "event_total": 52,
+      "last_rank": 10,
+      "player_name": "Jack Dunn",
+      "rank": 34,
+      "rank_sort": 34,
+      "total": 996
+    },
+    {
+      "club_badge_src": null,
+      "entry": 1937640,
+      "entry_name": "Brownies",
+      "event_total": 53,
+      "last_rank": 12,
+      "player_name": "Tony Fernandez",
+      "rank": 34,
+      "rank_sort": 35,
+      "total": 996
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/819758/7a34cdcf-243f-4329-884c-2bfaf4c831b0.png",
+      "entry": 819758,
+      "entry_name": "Pole Calmer",
+      "event_total": 68,
+      "last_rank": 99,
+      "player_name": "Alex Hardie",
+      "rank": 36,
+      "rank_sort": 36,
+      "total": 995
+    },
+    {
+      "club_badge_src": null,
+      "entry": 4566634,
+      "entry_name": "Svi u gol",
+      "event_total": 75,
+      "last_rank": 180,
+      "player_name": "Anis Duzic",
+      "rank": 37,
+      "rank_sort": 37,
+      "total": 995
+    },
+    {
+      "club_badge_src": null,
+      "entry": 5359755,
+      "entry_name": "Ville's Team",
+      "event_total": 63,
+      "last_rank": 52,
+      "player_name": "Ville Valkonen",
+      "rank": 38,
+      "rank_sort": 38,
+      "total": 995
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/209632/7f64f60e-74eb-4114-9b7a-dd28a8ca461b.png",
+      "entry": 469175,
+      "entry_name": "Up in the Ajer",
+      "event_total": 79,
+      "last_rank": 280,
+      "player_name": "Eric Polese-Lopez",
+      "rank": 39,
+      "rank_sort": 39,
+      "total": 995
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/483424/1b6bc113-562c-48c8-89ba-c3ef057f141f.png",
+      "entry": 483424,
+      "entry_name": "King Cuyper! #1774",
+      "event_total": 70,
+      "last_rank": 80,
+      "player_name": "Ian Bayley",
+      "rank": 39,
+      "rank_sort": 40,
+      "total": 995
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/1867416/18861e54-58d6-46a6-b0e3-64ebca0d7a14.png",
+      "entry": 2089946,
+      "entry_name": "\u0645\u0633\u0627 \u0645\u0633\u0627 \u064a\u0627 \u0631\u0624\u0648\u0641",
+      "event_total": 72,
+      "last_rank": 150,
+      "player_name": "mohy ibrahem",
+      "rank": 41,
+      "rank_sort": 41,
+      "total": 995
+    },
+    {
+      "club_badge_src": null,
+      "entry": 1114609,
+      "entry_name": "Clever Bandits",
+      "event_total": 63,
+      "last_rank": 59,
+      "player_name": "Collette Krajcik",
+      "rank": 42,
+      "rank_sort": 42,
+      "total": 994
+    },
+    {
+      "club_badge_src": null,
+      "entry": 1111798,
+      "entry_name": "Deadly Rhinos United",
+      "event_total": 74,
+      "last_rank": 196,
+      "player_name": "Ricard Peatman",
+      "rank": 43,
+      "rank_sort": 43,
+      "total": 994
+    },
+    {
+      "club_badge_src": null,
+      "entry": 6284656,
+      "entry_name": "Iraola Grande",
+      "event_total": 68,
+      "last_rank": 117,
+      "player_name": "Anthony Messina",
+      "rank": 44,
+      "rank_sort": 44,
+      "total": 994
+    },
+    {
+      "club_badge_src": null,
+      "entry": 68808,
+      "entry_name": "Beef Cherki",
+      "event_total": 73,
+      "last_rank": 183,
+      "player_name": "Joseph Deane",
+      "rank": 45,
+      "rank_sort": 45,
+      "total": 993
+    },
+    {
+      "club_badge_src": null,
+      "entry": 12666,
+      "entry_name": "\u0641\u0631\u064a\u0642 Khaled",
+      "event_total": 87,
+      "last_rank": 849,
+      "player_name": "Khaled Mostafa",
+      "rank": 46,
+      "rank_sort": 46,
+      "total": 993
+    },
+    {
+      "club_badge_src": null,
+      "entry": 4471762,
+      "entry_name": "Change Name",
+      "event_total": 83,
+      "last_rank": 526,
+      "player_name": "Tudorescu Emanuel",
+      "rank": 46,
+      "rank_sort": 47,
+      "total": 993
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/49526/55a3a3f1-5e05-4239-8b18-3fdcb9d24a65.png",
+      "entry": 49526,
+      "entry_name": "Diallo or nothing",
+      "event_total": 63,
+      "last_rank": 67,
+      "player_name": "Haydar Ahmed",
+      "rank": 48,
+      "rank_sort": 48,
+      "total": 993
+    },
+    {
+      "club_badge_src": null,
+      "entry": 135772,
+      "entry_name": "Real Mushypeas",
+      "event_total": 88,
+      "last_rank": 961,
+      "player_name": "Marc Yonkers",
+      "rank": 49,
+      "rank_sort": 49,
+      "total": 992
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/345441/850e1d07-c88e-4030-a156-b77ffd1f8601.png",
+      "entry": 345441,
+      "entry_name": "fayewaree",
+      "event_total": 85,
+      "last_rank": 703,
+      "player_name": "Faye Conway",
+      "rank": 50,
+      "rank_sort": 50,
+      "total": 992
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/1050012/343aba48-4d11-42ad-8c35-cca189494bc0.png",
+      "entry": 936917,
+      "entry_name": "Emegha Big Mess",
+      "event_total": 95,
+      "last_rank": 1941,
+      "player_name": "Lewis Sullivan",
+      "rank": 51,
+      "rank_sort": 51,
+      "total": 992
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/8050576/0ab43633-fa1b-4523-98cb-6c8d7d193065.png",
+      "entry": 8050576,
+      "entry_name": "Pique Blinders",
+      "event_total": 67,
+      "last_rank": 125,
+      "player_name": "Huw Adams",
+      "rank": 51,
+      "rank_sort": 52,
+      "total": 992
+    },
+    {
+      "club_badge_src": null,
+      "entry": 939541,
+      "entry_name": "Dunk and disorderly",
+      "event_total": 57,
+      "last_rank": 33,
+      "player_name": "Andy Dymond",
+      "rank": 53,
+      "rank_sort": 53,
+      "total": 992
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/6664768/574460ae-2ebc-462c-914c-216a3276b904.png",
+      "entry": 5333454,
+      "entry_name": "\u0110OGERI",
+      "event_total": 34,
+      "last_rank": 3,
+      "player_name": "Marko Kalini\u0107",
+      "rank": 53,
+      "rank_sort": 54,
+      "total": 992
+    },
+    {
+      "club_badge_src": null,
+      "entry": 16124,
+      "entry_name": "FC IRON TANK",
+      "event_total": 68,
+      "last_rank": 140,
+      "player_name": "Lewis Mwangi",
+      "rank": 55,
+      "rank_sort": 55,
+      "total": 991
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/1599427/e185b2aa-8428-4b75-9763-37f1a0cf0000.png",
+      "entry": 1599427,
+      "entry_name": "Up_Da_Rocks FC",
+      "event_total": 62,
+      "last_rank": 73,
+      "player_name": "jason evans",
+      "rank": 56,
+      "rank_sort": 56,
+      "total": 991
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/6330359/7c93b8c3-8596-43d4-9938-d49156244b9f.png",
+      "entry": 1321322,
+      "entry_name": "OKBYE",
+      "event_total": 80,
+      "last_rank": 495,
+      "player_name": "Asan Gajurel",
+      "rank": 57,
+      "rank_sort": 57,
+      "total": 991
+    },
+    {
+      "club_badge_src": null,
+      "entry": 3023302,
+      "entry_name": "CTRL ALT DE LIGT",
+      "event_total": 65,
+      "last_rank": 108,
+      "player_name": "Zach Wright-Davies",
+      "rank": 57,
+      "rank_sort": 58,
+      "total": 991
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/4713363/04648e5b-a922-419b-80c8-ce2f3f5829e8.png",
+      "entry": 4713363,
+      "entry_name": "TheDonKibathi",
+      "event_total": 58,
+      "last_rank": 45,
+      "player_name": "Antony Munene",
+      "rank": 57,
+      "rank_sort": 59,
+      "total": 991
+    },
+    {
+      "club_badge_src": null,
+      "entry": 258001,
+      "entry_name": "Rohling in the Deep",
+      "event_total": 67,
+      "last_rank": 142,
+      "player_name": "Peter Hewitt",
+      "rank": 60,
+      "rank_sort": 60,
+      "total": 990
+    },
+    {
+      "club_badge_src": null,
+      "entry": 45211,
+      "entry_name": "FC Sabrinside",
+      "event_total": 46,
+      "last_rank": 8,
+      "player_name": "Sabri Suvakci",
+      "rank": 61,
+      "rank_sort": 61,
+      "total": 990
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/1271972/e559b043-fb59-4fd0-a984-9c43aee8e56e.png",
+      "entry": 85994,
+      "entry_name": "CungaLunga",
+      "event_total": 53,
+      "last_rank": 29,
+      "player_name": "Sejdalija Bekti\u0107",
+      "rank": 62,
+      "rank_sort": 62,
+      "total": 990
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/464709/42426b1f-173b-4a72-951a-a2c0073a7be3.png",
+      "entry": 464709,
+      "entry_name": "ViPa",
+      "event_total": 63,
+      "last_rank": 100,
+      "player_name": "Ville-Veikko Nuutinen",
+      "rank": 62,
+      "rank_sort": 63,
+      "total": 990
+    },
+    {
+      "club_badge_src": null,
+      "entry": 990424,
+      "entry_name": "Feral Rovers Town",
+      "event_total": 65,
+      "last_rank": 121,
+      "player_name": "Lester Ruddle",
+      "rank": 62,
+      "rank_sort": 64,
+      "total": 990
+    },
+    {
+      "club_badge_src": null,
+      "entry": 1573587,
+      "entry_name": "Balasz Steel",
+      "event_total": 85,
+      "last_rank": 881,
+      "player_name": "Oscar Gyllenberg",
+      "rank": 62,
+      "rank_sort": 65,
+      "total": 990
+    },
+    {
+      "club_badge_src": null,
+      "entry": 5185099,
+      "entry_name": "Gavin's Team",
+      "event_total": 65,
+      "last_rank": 125,
+      "player_name": "Gavin Walmsley",
+      "rank": 62,
+      "rank_sort": 66,
+      "total": 990
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/381787/96afd7e7-65a7-42dc-b6c9-76ef09e2b83b.png",
+      "entry": 33049,
+      "entry_name": "\u2663\ufe0fEl Profesor\u2663\ufe0f",
+      "event_total": 74,
+      "last_rank": 300,
+      "player_name": "Rnic Milos",
+      "rank": 67,
+      "rank_sort": 67,
+      "total": 989
+    },
+    {
+      "club_badge_src": null,
+      "entry": 2584504,
+      "entry_name": "Cole Dancers",
+      "event_total": 55,
+      "last_rank": 36,
+      "player_name": "George Palmer",
+      "rank": 67,
+      "rank_sort": 68,
+      "total": 989
+    },
+    {
+      "club_badge_src": null,
+      "entry": 375939,
+      "entry_name": "Michel's Team",
+      "event_total": 90,
+      "last_rank": 1521,
+      "player_name": "Michel Strugar",
+      "rank": 69,
+      "rank_sort": 69,
+      "total": 989
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/848633/fc127b3a-27fd-47ce-b132-af213c9cb9ba.png",
+      "entry": 703096,
+      "entry_name": "Combined United",
+      "event_total": 48,
+      "last_rank": 18,
+      "player_name": "Jamalulail Amin",
+      "rank": 70,
+      "rank_sort": 70,
+      "total": 989
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/58564/116bd733-9f04-41fb-b929-72df003ff410.png",
+      "entry": 15823,
+      "entry_name": "Kustosz Jab\u0142ko",
+      "event_total": 63,
+      "last_rank": 118,
+      "player_name": "Ola Go\u0142aszewska",
+      "rank": 71,
+      "rank_sort": 71,
+      "total": 988
+    },
+    {
+      "club_badge_src": null,
+      "entry": 112097,
+      "entry_name": "Argaliot tut",
+      "event_total": 56,
+      "last_rank": 51,
+      "player_name": "Danny Zastenker",
+      "rank": 72,
+      "rank_sort": 72,
+      "total": 988
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/1172348/b161aef9-da7f-430e-b10a-548378b4c37d.png",
+      "entry": 293389,
+      "entry_name": "Too EZE",
+      "event_total": 59,
+      "last_rank": 73,
+      "player_name": "Shahin Jafari",
+      "rank": 73,
+      "rank_sort": 73,
+      "total": 988
+    },
+    {
+      "club_badge_src": null,
+      "entry": 330225,
+      "entry_name": "Vi moser p\u00e5",
+      "event_total": 59,
+      "last_rank": 73,
+      "player_name": "Martin Aspelund",
+      "rank": 73,
+      "rank_sort": 74,
+      "total": 988
+    },
+    {
+      "club_badge_src": null,
+      "entry": 481707,
+      "entry_name": "Kneesweak Armstrong",
+      "event_total": 78,
+      "last_rank": 542,
+      "player_name": "Rose Farbrother",
+      "rank": 73,
+      "rank_sort": 75,
+      "total": 988
+    },
+    {
+      "club_badge_src": null,
+      "entry": 1367416,
+      "entry_name": "Ba3am",
+      "event_total": 67,
+      "last_rank": 169,
+      "player_name": "Basam Mahmoudi",
+      "rank": 73,
+      "rank_sort": 76,
+      "total": 988
+    },
+    {
+      "club_badge_src": null,
+      "entry": 1438252,
+      "entry_name": "PepRouletteSurvivors",
+      "event_total": 76,
+      "last_rank": 422,
+      "player_name": "Tomislav Brdar",
+      "rank": 77,
+      "rank_sort": 77,
+      "total": 988
+    },
+    {
+      "club_badge_src": null,
+      "entry": 2573588,
+      "entry_name": "Guru XI",
+      "event_total": 73,
+      "last_rank": 310,
+      "player_name": "Kristoffer Huru",
+      "rank": 77,
+      "rank_sort": 78,
+      "total": 988
+    },
+    {
+      "club_badge_src": null,
+      "entry": 5595941,
+      "entry_name": "1otb jake",
+      "event_total": 56,
+      "last_rank": 55,
+      "player_name": "Jaakko Kinnunen",
+      "rank": 77,
+      "rank_sort": 79,
+      "total": 988
+    },
+    {
+      "club_badge_src": null,
+      "entry": 1243076,
+      "entry_name": "Blue Master",
+      "event_total": 62,
+      "last_rank": 113,
+      "player_name": "Stein Gjerding",
+      "rank": 80,
+      "rank_sort": 80,
+      "total": 988
+    },
+    {
+      "club_badge_src": null,
+      "entry": 2344697,
+      "entry_name": "Mucker XI",
+      "event_total": 74,
+      "last_rank": 380,
+      "player_name": "Thomas Henley",
+      "rank": 81,
+      "rank_sort": 81,
+      "total": 987
+    },
+    {
+      "club_badge_src": null,
+      "entry": 320424,
+      "entry_name": "Ctrl Alt Deligt",
+      "event_total": 80,
+      "last_rank": 724,
+      "player_name": "Chris Tully",
+      "rank": 82,
+      "rank_sort": 82,
+      "total": 987
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/5387502/eccb048b-ab89-4bd7-a5ed-6161caeec485.png",
+      "entry": 3154804,
+      "entry_name": "Theatre of Screams",
+      "event_total": 58,
+      "last_rank": 73,
+      "player_name": "Eduardo Cruz",
+      "rank": 82,
+      "rank_sort": 83,
+      "total": 987
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/250692/66b75a2e-7c7f-41d1-a79f-8ee8f4d7e430.png",
+      "entry": 250692,
+      "entry_name": "Glas half full",
+      "event_total": 48,
+      "last_rank": 24,
+      "player_name": "Alex Hall",
+      "rank": 84,
+      "rank_sort": 84,
+      "total": 987
+    },
+    {
+      "club_badge_src": null,
+      "entry": 792185,
+      "entry_name": "Lewandowski XI",
+      "event_total": 63,
+      "last_rank": 136,
+      "player_name": "Walt Sins",
+      "rank": 84,
+      "rank_sort": 85,
+      "total": 987
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/1737780/482d557b-85e6-442c-92e4-08827d6e327d.png",
+      "entry": 1737780,
+      "entry_name": "House of Waly",
+      "event_total": 58,
+      "last_rank": 48,
+      "player_name": "sherif waly",
+      "rank": 86,
+      "rank_sort": 86,
+      "total": 987
+    },
+    {
+      "club_badge_src": null,
+      "entry": 748,
+      "entry_name": "instinctive.substack",
+      "event_total": 71,
+      "last_rank": 301,
+      "player_name": "FPL Instinctive",
+      "rank": 87,
+      "rank_sort": 87,
+      "total": 986
+    },
+    {
+      "club_badge_src": null,
+      "entry": 76566,
+      "entry_name": "Vanilla Rice",
+      "event_total": 61,
+      "last_rank": 121,
+      "player_name": "Michael Lewis",
+      "rank": 88,
+      "rank_sort": 88,
+      "total": 986
+    },
+    {
+      "club_badge_src": null,
+      "entry": 7580288,
+      "entry_name": "Turkish De Ligt",
+      "event_total": 56,
+      "last_rank": 65,
+      "player_name": "Akhil Kesav",
+      "rank": 88,
+      "rank_sort": 89,
+      "total": 986
+    },
+    {
+      "club_badge_src": null,
+      "entry": 960520,
+      "entry_name": "Savage Rhinos Ultras",
+      "event_total": 82,
+      "last_rank": 998,
+      "player_name": "Thayne Rorabacher",
+      "rank": 90,
+      "rank_sort": 90,
+      "total": 986
+    },
+    {
+      "club_badge_src": null,
+      "entry": 1001174,
+      "entry_name": "Savage Wizards Vale",
+      "event_total": 80,
+      "last_rank": 788,
+      "player_name": "Duffy Mctush",
+      "rank": 90,
+      "rank_sort": 91,
+      "total": 986
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/1501235/f6ba910a-65ef-4bae-8f62-27dbc63f7c10.png",
+      "entry": 1501235,
+      "entry_name": "your Wirtz nightmare",
+      "event_total": 66,
+      "last_rank": 189,
+      "player_name": "James Baylis",
+      "rank": 90,
+      "rank_sort": 92,
+      "total": 986
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/8009303/fe08e062-ca02-4707-9f61-d199a60e5649.png",
+      "entry": 8009303,
+      "entry_name": "Ekitike-taka",
+      "event_total": 56,
+      "last_rank": 67,
+      "player_name": "Ayodeji Ogundare",
+      "rank": 90,
+      "rank_sort": 93,
+      "total": 986
+    },
+    {
+      "club_badge_src": null,
+      "entry": 71002,
+      "entry_name": "Who Ajer",
+      "event_total": 53,
+      "last_rank": 45,
+      "player_name": "ollie knight",
+      "rank": 94,
+      "rank_sort": 94,
+      "total": 986
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/446122/a93603dc-b97d-4540-b49e-c884a1069bc9.png",
+      "entry": 158536,
+      "entry_name": "KIWAJO JAKOTAKO",
+      "event_total": 41,
+      "last_rank": 6,
+      "player_name": "Igor Kostrzewa",
+      "rank": 94,
+      "rank_sort": 95,
+      "total": 986
+    },
+    {
+      "club_badge_src": null,
+      "entry": 1678467,
+      "entry_name": "Gro\u00dfly Overrated",
+      "event_total": 48,
+      "last_rank": 26,
+      "player_name": "Haydon Christou",
+      "rank": 94,
+      "rank_sort": 96,
+      "total": 986
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/26951/cb0452a3-f935-4b3c-ae55-d3b53cab5f6b.png",
+      "entry": 2941805,
+      "entry_name": "Wakanda FC",
+      "event_total": 56,
+      "last_rank": 67,
+      "player_name": "Tinashe Gongera",
+      "rank": 94,
+      "rank_sort": 97,
+      "total": 986
+    },
+    {
+      "club_badge_src": null,
+      "entry": 3720028,
+      "entry_name": "Kai me a river",
+      "event_total": 54,
+      "last_rank": 55,
+      "player_name": "Rohil Bhattad",
+      "rank": 94,
+      "rank_sort": 98,
+      "total": 986
+    },
+    {
+      "club_badge_src": "https://fantasy.premierleague.com/gcs/plfpl-production-adobe-approved/plfpl-production/6937378/875f3685-7864-4b83-8358-faf05b07a9f5.png",
+      "entry": 6937378,
+      "entry_name": "CDCFC",
+      "event_total": 73,
+      "last_rank": 392,
+      "player_name": "CALUM CHERRY",
+      "rank": 94,
+      "rank_sort": 99,
+      "total": 986
+    },
+    {
+      "club_badge_src": null,
+      "entry": 1929106,
+      "entry_name": "Yamal Sells Avon",
+      "event_total": 66,
+      "last_rank": 207,
+      "player_name": "Ryan Connor",
+      "rank": 100,
+      "rank_sort": 100,
+      "total": 986
+    }
+  ],
+  "managers": [
+    {
+      "entry": 54837,
+      "rank": 1,
+      "player_name": "Michael Roberts",
+      "total": 1028,
+      "event_total": 72,
+      "picks": [
+        {
+          "element": 385,
+          "position": 1,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 504,
+          "position": 2,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 334,
+          "position": 3,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 566,
+          "position": 4,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 368,
+          "position": 5,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 426,
+          "position": 6,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 480,
+          "position": 7,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 68,
+          "position": 8,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 346,
+          "position": 9,
+          "multiplier": 2,
+          "is_captain": true
+        },
+        {
+          "element": 166,
+          "position": 10,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 411,
+          "position": 11,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 496,
+          "position": 12,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 124,
+          "position": 13,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 362,
+          "position": 14,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 112,
+          "position": 15,
+          "multiplier": 0,
+          "is_captain": false
+        }
+      ],
+      "captain": 346,
+      "chip": null,
+      "event_transfers": 2,
+      "event_transfers_cost": 0
+    },
+    {
+      "entry": 5454446,
+      "rank": 2,
+      "player_name": "Abd El Rahman Kassem",
+      "total": 1023,
+      "event_total": 79,
+      "picks": [
+        {
+          "element": 385,
+          "position": 1,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 334,
+          "position": 2,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 566,
+          "position": 3,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 60,
+          "position": 4,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 504,
+          "position": 5,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 426,
+          "position": 6,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 480,
+          "position": 7,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 40,
+          "position": 8,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 346,
+          "position": 9,
+          "multiplier": 2,
+          "is_captain": true
+        },
+        {
+          "element": 411,
+          "position": 10,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 249,
+          "position": 11,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 109,
+          "position": 12,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 124,
+          "position": 13,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 183,
+          "position": 14,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 31,
+          "position": 15,
+          "multiplier": 0,
+          "is_captain": false
+        }
+      ],
+      "captain": 346,
+      "chip": null,
+      "event_transfers": 2,
+      "event_transfers_cost": 0
+    },
+    {
+      "entry": 7563,
+      "rank": 3,
+      "player_name": "Siraphob Tongrubkaew",
+      "total": 1020,
+      "event_total": 89,
+      "picks": [
+        {
+          "element": 109,
+          "position": 1,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 334,
+          "position": 2,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 469,
+          "position": 3,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 566,
+          "position": 4,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 426,
+          "position": 5,
+          "multiplier": 2,
+          "is_captain": true
+        },
+        {
+          "element": 68,
+          "position": 6,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 480,
+          "position": 7,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 154,
+          "position": 8,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 346,
+          "position": 9,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 411,
+          "position": 10,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 249,
+          "position": 11,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 252,
+          "position": 12,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 115,
+          "position": 13,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 124,
+          "position": 14,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 112,
+          "position": 15,
+          "multiplier": 0,
+          "is_captain": false
+        }
+      ],
+      "captain": 426,
+      "chip": null,
+      "event_transfers": 0,
+      "event_transfers_cost": 0
+    },
+    {
+      "entry": 799349,
+      "rank": 4,
+      "player_name": "Gian Boyes",
+      "total": 1017,
+      "event_total": 44,
+      "picks": [
+        {
+          "element": 385,
+          "position": 1,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 566,
+          "position": 2,
+          "multiplier": 2,
+          "is_captain": true
+        },
+        {
+          "element": 334,
+          "position": 3,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 115,
+          "position": 4,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 453,
+          "position": 5,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 480,
+          "position": 6,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 366,
+          "position": 7,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 15,
+          "position": 8,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 411,
+          "position": 9,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 346,
+          "position": 10,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 79,
+          "position": 11,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 109,
+          "position": 12,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 124,
+          "position": 13,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 356,
+          "position": 14,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 112,
+          "position": 15,
+          "multiplier": 0,
+          "is_captain": false
+        }
+      ],
+      "captain": 566,
+      "chip": null,
+      "event_transfers": 1,
+      "event_transfers_cost": 0
+    },
+    {
+      "entry": 42821,
+      "rank": 5,
+      "player_name": "Oliver Heiestad",
+      "total": 1015,
+      "event_total": 88,
+      "picks": [
+        {
+          "element": 1,
+          "position": 1,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 4,
+          "position": 2,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 566,
+          "position": 3,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 334,
+          "position": 4,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 115,
+          "position": 5,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 480,
+          "position": 6,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 68,
+          "position": 7,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 426,
+          "position": 8,
+          "multiplier": 2,
+          "is_captain": true
+        },
+        {
+          "element": 183,
+          "position": 9,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 346,
+          "position": 10,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 411,
+          "position": 11,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 273,
+          "position": 12,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 124,
+          "position": 13,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 112,
+          "position": 14,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 321,
+          "position": 15,
+          "multiplier": 0,
+          "is_captain": false
+        }
+      ],
+      "captain": 426,
+      "chip": null,
+      "event_transfers": 0,
+      "event_transfers_cost": 0
+    },
+    {
+      "entry": 245325,
+      "rank": 6,
+      "player_name": "Tom Wheaton",
+      "total": 1011,
+      "event_total": 67,
+      "picks": [
+        {
+          "element": 385,
+          "position": 1,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 334,
+          "position": 2,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 566,
+          "position": 3,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 4,
+          "position": 4,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 183,
+          "position": 5,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 480,
+          "position": 6,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 68,
+          "position": 7,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 124,
+          "position": 8,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 379,
+          "position": 9,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 411,
+          "position": 10,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 346,
+          "position": 11,
+          "multiplier": 2,
+          "is_captain": true
+        },
+        {
+          "element": 496,
+          "position": 12,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 53,
+          "position": 13,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 504,
+          "position": 14,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 112,
+          "position": 15,
+          "multiplier": 0,
+          "is_captain": false
+        }
+      ],
+      "captain": 346,
+      "chip": null,
+      "event_transfers": 1,
+      "event_transfers_cost": 0
+    },
+    {
+      "entry": 1475036,
+      "rank": 7,
+      "player_name": "Ege Bayraktaroglu",
+      "total": 1011,
+      "event_total": 72,
+      "picks": [
+        {
+          "element": 57,
+          "position": 1,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 31,
+          "position": 2,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 334,
+          "position": 3,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 115,
+          "position": 4,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 453,
+          "position": 5,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 68,
+          "position": 6,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 368,
+          "position": 7,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 426,
+          "position": 8,
+          "multiplier": 2,
+          "is_captain": true
+        },
+        {
+          "element": 411,
+          "position": 9,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 166,
+          "position": 10,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 346,
+          "position": 11,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 1,
+          "position": 12,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 53,
+          "position": 13,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 173,
+          "position": 14,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 112,
+          "position": 15,
+          "multiplier": 0,
+          "is_captain": false
+        }
+      ],
+      "captain": 426,
+      "chip": null,
+      "event_transfers": 1,
+      "event_transfers_cost": 0
+    },
+    {
+      "entry": 2953815,
+      "rank": 8,
+      "player_name": "Albion Latifi",
+      "total": 1009,
+      "event_total": 46,
+      "picks": [
+        {
+          "element": 1,
+          "position": 1,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 60,
+          "position": 2,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 4,
+          "position": 3,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 330,
+          "position": 4,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 115,
+          "position": 5,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 453,
+          "position": 6,
+          "multiplier": 2,
+          "is_captain": true
+        },
+        {
+          "element": 68,
+          "position": 7,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 366,
+          "position": 8,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 79,
+          "position": 9,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 411,
+          "position": 10,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 249,
+          "position": 11,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 496,
+          "position": 12,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 40,
+          "position": 13,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 124,
+          "position": 14,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 112,
+          "position": 15,
+          "multiplier": 0,
+          "is_captain": false
+        }
+      ],
+      "captain": 453,
+      "chip": null,
+      "event_transfers": 0,
+      "event_transfers_cost": 0
+    },
+    {
+      "entry": 38834,
+      "rank": 9,
+      "player_name": "Matthew Munnings",
+      "total": 1008,
+      "event_total": 74,
+      "picks": [
+        {
+          "element": 1,
+          "position": 1,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 334,
+          "position": 2,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 362,
+          "position": 3,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 566,
+          "position": 4,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 53,
+          "position": 5,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 366,
+          "position": 6,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 480,
+          "position": 7,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 426,
+          "position": 8,
+          "multiplier": 2,
+          "is_captain": true
+        },
+        {
+          "element": 411,
+          "position": 9,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 249,
+          "position": 10,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 346,
+          "position": 11,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 58,
+          "position": 12,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 115,
+          "position": 13,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 183,
+          "position": 14,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 112,
+          "position": 15,
+          "multiplier": 0,
+          "is_captain": false
+        }
+      ],
+      "captain": 426,
+      "chip": null,
+      "event_transfers": 0,
+      "event_transfers_cost": 0
+    },
+    {
+      "entry": 8568048,
+      "rank": 10,
+      "player_name": "Stephen Ball",
+      "total": 1008,
+      "event_total": 68,
+      "picks": [
+        {
+          "element": 109,
+          "position": 1,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 4,
+          "position": 2,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 60,
+          "position": 3,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 334,
+          "position": 4,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 366,
+          "position": 5,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 15,
+          "position": 6,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 480,
+          "position": 7,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 124,
+          "position": 8,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 79,
+          "position": 9,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 346,
+          "position": 10,
+          "multiplier": 2,
+          "is_captain": true
+        },
+        {
+          "element": 411,
+          "position": 11,
+          "multiplier": 1,
+          "is_captain": false
+        },
+        {
+          "element": 82,
+          "position": 12,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 127,
+          "position": 13,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 112,
+          "position": 14,
+          "multiplier": 0,
+          "is_captain": false
+        },
+        {
+          "element": 87,
+          "position": 15,
+          "multiplier": 0,
+          "is_captain": false
+        }
+      ],
+      "captain": 346,
+      "chip": null,
+      "event_transfers": 1,
+      "event_transfers_cost": 0
+    }
+  ],
+  "summary": {
+    "gw": 14,
+    "sample_size": 10,
+    "most_owned_players": [
+      {
+        "element": 411,
+        "count": 10,
+        "ownership_pct": 100.0,
+        "started": 10
+      },
+      {
+        "element": 334,
+        "count": 9,
+        "ownership_pct": 90.0,
+        "started": 9
+      },
+      {
+        "element": 346,
+        "count": 9,
+        "ownership_pct": 90.0,
+        "started": 9
+      },
+      {
+        "element": 112,
+        "count": 9,
+        "ownership_pct": 90.0,
+        "started": 0
+      },
+      {
+        "element": 480,
+        "count": 8,
+        "ownership_pct": 80.0,
+        "started": 8
+      },
+      {
+        "element": 124,
+        "count": 8,
+        "ownership_pct": 80.0,
+        "started": 2
+      },
+      {
+        "element": 566,
+        "count": 7,
+        "ownership_pct": 70.0,
+        "started": 7
+      },
+      {
+        "element": 426,
+        "count": 6,
+        "ownership_pct": 60.0,
+        "started": 6
+      },
+      {
+        "element": 68,
+        "count": 6,
+        "ownership_pct": 60.0,
+        "started": 6
+      },
+      {
+        "element": 115,
+        "count": 6,
+        "ownership_pct": 60.0,
+        "started": 4
+      },
+      {
+        "element": 385,
+        "count": 4,
+        "ownership_pct": 40.0,
+        "started": 4
+      },
+      {
+        "element": 249,
+        "count": 4,
+        "ownership_pct": 40.0,
+        "started": 4
+      },
+      {
+        "element": 109,
+        "count": 4,
+        "ownership_pct": 40.0,
+        "started": 2
+      },
+      {
+        "element": 183,
+        "count": 4,
+        "ownership_pct": 40.0,
+        "started": 2
+      },
+      {
+        "element": 366,
+        "count": 4,
+        "ownership_pct": 40.0,
+        "started": 4
+      },
+      {
+        "element": 1,
+        "count": 4,
+        "ownership_pct": 40.0,
+        "started": 3
+      },
+      {
+        "element": 4,
+        "count": 4,
+        "ownership_pct": 40.0,
+        "started": 4
+      },
+      {
+        "element": 504,
+        "count": 3,
+        "ownership_pct": 30.0,
+        "started": 2
+      },
+      {
+        "element": 496,
+        "count": 3,
+        "ownership_pct": 30.0,
+        "started": 0
+      },
+      {
+        "element": 60,
+        "count": 3,
+        "ownership_pct": 30.0,
+        "started": 3
+      }
+    ],
+    "most_captained": [
+      {
+        "element": 346,
+        "count": 4
+      },
+      {
+        "element": 426,
+        "count": 4
+      },
+      {
+        "element": 566,
+        "count": 1
+      },
+      {
+        "element": 453,
+        "count": 1
+      }
+    ],
+    "popular_transfers": {
+      "in": [
+        {
+          "element": 346,
+          "net_in": 6
+        },
+        {
+          "element": 426,
+          "net_in": 6
+        },
+        {
+          "element": 480,
+          "net_in": 5
+        },
+        {
+          "element": 1,
+          "net_in": 2
+        },
+        {
+          "element": 183,
+          "net_in": 2
+        },
+        {
+          "element": 249,
+          "net_in": 2
+        },
+        {
+          "element": 4,
+          "net_in": 1
+        },
+        {
+          "element": 53,
+          "net_in": 1
+        },
+        {
+          "element": 566,
+          "net_in": 1
+        },
+        {
+          "element": 57,
+          "net_in": 1
+        }
+      ],
+      "out": [
+        {
+          "element": 40,
+          "net_out": 6
+        },
+        {
+          "element": 154,
+          "net_out": 4
+        },
+        {
+          "element": 366,
+          "net_out": 3
+        },
+        {
+          "element": 379,
+          "net_out": 3
+        },
+        {
+          "element": 166,
+          "net_out": 3
+        },
+        {
+          "element": 8,
+          "net_out": 2
+        },
+        {
+          "element": 79,
+          "net_out": 2
+        },
+        {
+          "element": 124,
+          "net_out": 2
+        },
+        {
+          "element": 385,
+          "net_out": 2
+        },
+        {
+          "element": 496,
+          "net_out": 2
+        }
+      ]
+    },
+    "chips_played": {}
+  }
+}
