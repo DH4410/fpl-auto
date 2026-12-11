@@ -1,0 +1,40 @@
+{
+  "gw": 15,
+  "approved_transfers": [
+    {
+      "element_in": 170,
+      "name_in": "Emegha",
+      "purchase_price": 49,
+      "element_out": 166,
+      "name_out": "N.Jackson",
+      "selling_price": 71,
+      "position": 4
+    }
+  ],
+  "approved_chip": "3xc",
+  "expected_net_gain": 18.83,
+  "expected_gross_gain": 18.83,
+  "hit_count": 0,
+  "captain": {
+    "element": 183,
+    "name": "Rudoni",
+    "xpts": 7.32
+  },
+  "vice": {
+    "element": 170,
+    "name": "Emegha",
+    "xpts": 5.85
+  },
+  "reasoning": "Planner proposes 1 transfer(s) worth +18.83 xPts gross over 6 GWs (+18.83 net of 0 hit(s)). Chip 3xc approved for GW15 (est. +7.3 pts, threshold 5.7). Play Triple Captain this GW (est. +7.3 pts; needs 5.7). 5 GW(s) remain before this chip set expires with 1 chip(s) unused; expiry only softens thresholds and never forces a chip. NOTE: Bogle is flagged urgent (5 yellow cards \u2014 1-match suspension.) but the optimiser kept them \u2014 benched or judged still worth holding.",
+  "transfer_plan_kind": "ordinary",
+  "execution_plan_version": 4,
+  "model_health": {
+    "loaded": true,
+    "inference_ok": true,
+    "error": null
+  },
+  "requires_replan": false,
+  "wildcard_validation_errors": [],
+  "wildcard_validated": false,
+  "vetoed_element_ids": []
+}
