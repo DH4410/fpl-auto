@@ -1,5 +1,5 @@
 {
-  "last_analyzed_gw": 14,
+  "last_analyzed_gw": 15,
   "last_simulated_gw": 15,
   "last_executed_gw": 14,
   "approved_plan": {
@@ -372,87 +372,80 @@
     },
     {
       "action": "transfer_in",
-      "element": 533,
-      "name": "Mukiele",
-      "reason": "Replacement for Bogle: DEF \u00a35.3m, xPts 6.00, GW15 FDR 3.0.",
-      "priority": 0.81
-    },
-    {
-      "action": "transfer_in",
       "element": 60,
       "name": "Hill",
-      "reason": "Replacement for Bogle: DEF \u00a35.8m, xPts 6.20, GW15 FDR 5.0.",
+      "reason": "Replacement for Bogle: DEF \u00a35.9m, xPts 7.00, GW16 FDR 2.0.",
       "priority": 0.81
     },
     {
       "action": "transfer_in",
-      "element": 534,
-      "name": "Hume",
-      "reason": "Replacement for Bogle: DEF \u00a34.1m, xPts 5.80, GW15 FDR 3.0.",
+      "element": 445,
+      "name": "Thiaw",
+      "reason": "Replacement for Bogle: DEF \u00a34.9m, xPts 6.00, GW16 FDR 4.0.",
       "priority": 0.81
     },
     {
-      "action": "transfer_out",
-      "element": 366,
-      "name": "Wirtz",
-      "reason": "Scored 2 vs 6.8 expected in GW14 (delta -4.8).",
-      "priority": 0.24
-    },
-    {
       "action": "transfer_in",
-      "element": 453,
-      "name": "Barnes",
-      "reason": "Replacement for Wirtz: MID \u00a36.4m, xPts 7.00, GW15 FDR 2.0.",
-      "priority": 0.216
-    },
-    {
-      "action": "transfer_in",
-      "element": 52,
-      "name": "Alysson",
-      "reason": "Replacement for Wirtz: MID \u00a35.0m, xPts 6.60, GW15 FDR 2.0.",
-      "priority": 0.216
-    },
-    {
-      "action": "transfer_in",
-      "element": 95,
-      "name": "O.Dango",
-      "reason": "Replacement for Wirtz: MID \u00a36.2m, xPts 6.00, GW15 FDR 3.0.",
-      "priority": 0.216
-    },
-    {
-      "action": "transfer_out",
-      "element": 368,
-      "name": "Szoboszlai",
-      "reason": "Scored 2 vs 5.2 expected in GW14 (delta -3.2).",
-      "priority": 0.162
-    },
-    {
-      "action": "transfer_in",
-      "element": 453,
-      "name": "Barnes",
-      "reason": "Replacement for Szoboszlai: MID \u00a36.4m, xPts 7.00, GW15 FDR 2.0.",
-      "priority": 0.146
-    },
-    {
-      "action": "transfer_in",
-      "element": 52,
-      "name": "Alysson",
-      "reason": "Replacement for Szoboszlai: MID \u00a35.0m, xPts 6.60, GW15 FDR 2.0.",
-      "priority": 0.146
-    },
-    {
-      "action": "transfer_in",
-      "element": 95,
-      "name": "O.Dango",
-      "reason": "Replacement for Szoboszlai: MID \u00a36.2m, xPts 6.00, GW15 FDR 3.0.",
-      "priority": 0.146
+      "element": 539,
+      "name": "O'Nien",
+      "reason": "Replacement for Bogle: DEF \u00a33.9m, xPts 5.60, GW16 FDR 2.0.",
+      "priority": 0.81
     },
     {
       "action": "transfer_out",
       "element": 170,
       "name": "Emegha",
       "reason": "Hamstring injury - 50% chance of playing",
-      "priority": 1.0
+      "priority": 0.45
+    },
+    {
+      "action": "transfer_in",
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "reason": "Replacement for Emegha: FWD \u00a36.4m, xPts 6.60, GW16 FDR 2.0.",
+      "priority": 0.405
+    },
+    {
+      "action": "transfer_in",
+      "element": 223,
+      "name": "Mateta",
+      "reason": "Replacement for Emegha: FWD \u00a36.4m, xPts 6.60, GW16 FDR 3.0.",
+      "priority": 0.405
+    },
+    {
+      "action": "transfer_in",
+      "element": 271,
+      "name": "Muniz",
+      "reason": "Replacement for Emegha: FWD \u00a35.3m, xPts 5.80, GW16 FDR 4.0.",
+      "priority": 0.405
+    },
+    {
+      "action": "transfer_out",
+      "element": 183,
+      "name": "Rudoni",
+      "reason": "Scored 2 vs 7.3 expected in GW15 (delta -5.3).",
+      "priority": 0.266
+    },
+    {
+      "action": "transfer_in",
+      "element": 453,
+      "name": "Barnes",
+      "reason": "Replacement for Rudoni: MID \u00a36.5m, xPts 7.20, GW16 FDR 4.0.",
+      "priority": 0.239
+    },
+    {
+      "action": "transfer_in",
+      "element": 95,
+      "name": "O.Dango",
+      "reason": "Replacement for Rudoni: MID \u00a36.3m, xPts 7.00, GW16 FDR 3.0.",
+      "priority": 0.239
+    },
+    {
+      "action": "transfer_in",
+      "element": 86,
+      "name": "Lewis-Potter",
+      "reason": "Replacement for Rudoni: MID \u00a35.6m, xPts 6.40, GW16 FDR 3.0.",
+      "priority": 0.239
     }
   ]
 }
