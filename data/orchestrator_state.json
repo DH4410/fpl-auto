@@ -1,35 +1,35 @@
 {
   "last_analyzed_gw": 15,
-  "last_simulated_gw": 15,
+  "last_simulated_gw": 16,
   "last_executed_gw": 14,
   "approved_plan": {
-    "gw": 15,
+    "gw": 16,
     "approved_transfers": [
       {
-        "element_in": 170,
-        "name_in": "Emegha",
-        "purchase_price": 49,
-        "element_out": 166,
-        "name_out": "N.Jackson",
-        "selling_price": 71,
-        "position": 4
+        "element_in": 586,
+        "name_in": "Mendy",
+        "purchase_price": 41,
+        "element_out": 31,
+        "name_out": "Konsa",
+        "selling_price": 46,
+        "position": 2
       }
     ],
-    "approved_chip": "3xc",
-    "expected_net_gain": 18.83,
-    "expected_gross_gain": 18.83,
+    "approved_chip": null,
+    "expected_net_gain": 7.3,
+    "expected_gross_gain": 7.3,
     "hit_count": 0,
     "captain": {
       "element": 183,
       "name": "Rudoni",
-      "xpts": 7.32
+      "xpts": 6.33
     },
     "vice": {
-      "element": 170,
-      "name": "Emegha",
-      "xpts": 5.85
+      "element": 366,
+      "name": "Wirtz",
+      "xpts": 5.06
     },
-    "reasoning": "Planner proposes 1 transfer(s) worth +18.83 xPts gross over 6 GWs (+18.83 net of 0 hit(s)). Chip 3xc approved for GW15 (est. +7.3 pts, threshold 5.7). Play Triple Captain this GW (est. +7.3 pts; needs 5.7). 5 GW(s) remain before this chip set expires with 1 chip(s) unused; expiry only softens thresholds and never forces a chip. NOTE: Bogle is flagged urgent (5 yellow cards \u2014 1-match suspension.) but the optimiser kept them \u2014 benched or judged still worth holding.",
+    "reasoning": "Planner proposes 1 transfer(s) worth +7.30 xPts gross over 6 GWs (+7.30 net of 0 hit(s)). NOTE: Bogle is flagged urgent (5 yellow cards \u2014 1-match suspension.) but the optimiser kept them \u2014 benched or judged still worth holding.",
     "transfer_plan_kind": "ordinary",
     "execution_plan_version": 4,
     "model_health": {
@@ -61,46 +61,46 @@
         "is_vice_captain": false
       },
       {
-        "element": 504,
+        "element": 330,
         "position": 4,
         "is_captain": false,
         "is_vice_captain": false
       },
       {
-        "element": 124,
+        "element": 586,
         "position": 5,
         "is_captain": false,
         "is_vice_captain": false
       },
       {
-        "element": 183,
+        "element": 124,
         "position": 6,
+        "is_captain": false,
+        "is_vice_captain": false
+      },
+      {
+        "element": 183,
+        "position": 7,
         "is_captain": true,
         "is_vice_captain": false
       },
       {
         "element": 366,
-        "position": 7,
+        "position": 8,
         "is_captain": false,
-        "is_vice_captain": false
+        "is_vice_captain": true
       },
       {
         "element": 368,
-        "position": 8,
-        "is_captain": false,
-        "is_vice_captain": false
-      },
-      {
-        "element": 480,
         "position": 9,
         "is_captain": false,
         "is_vice_captain": false
       },
       {
-        "element": 170,
+        "element": 480,
         "position": 10,
         "is_captain": false,
-        "is_vice_captain": true
+        "is_vice_captain": false
       },
       {
         "element": 411,
@@ -121,13 +121,13 @@
         "is_vice_captain": false
       },
       {
-        "element": 330,
+        "element": 504,
         "position": 14,
         "is_captain": false,
         "is_vice_captain": false
       },
       {
-        "element": 31,
+        "element": 170,
         "position": 15,
         "is_captain": false,
         "is_vice_captain": false
@@ -135,23 +135,6 @@
     ],
     "entry_id": 2330027,
     "source_squad_signature": [
-      4,
-      31,
-      79,
-      115,
-      124,
-      166,
-      183,
-      330,
-      366,
-      368,
-      385,
-      411,
-      480,
-      504,
-      572
-    ],
-    "target_squad_signature": [
       4,
       31,
       79,
@@ -167,6 +150,23 @@
       480,
       504,
       572
+    ],
+    "target_squad_signature": [
+      4,
+      79,
+      115,
+      124,
+      170,
+      183,
+      330,
+      366,
+      368,
+      385,
+      411,
+      480,
+      504,
+      572,
+      586
     ],
     "planning_news_guard": [
       {
@@ -215,19 +215,10 @@
         "removed": false
       },
       {
-        "element": 166,
-        "status": "a",
-        "chance_next_round": null,
-        "news": "",
-        "can_select": true,
-        "can_transact": true,
-        "removed": false
-      },
-      {
         "element": 170,
-        "status": "a",
-        "chance_next_round": 100,
-        "news": "",
+        "status": "i",
+        "chance_next_round": 0,
+        "news": "Hamstring injury - Unknown return date",
         "can_select": true,
         "can_transact": true,
         "removed": false
@@ -312,9 +303,18 @@
         "can_select": true,
         "can_transact": true,
         "removed": false
+      },
+      {
+        "element": 586,
+        "status": "a",
+        "chance_next_round": 100,
+        "news": "",
+        "can_select": true,
+        "can_transact": true,
+        "removed": false
       }
     ],
-    "execute_target_utc": "2026-12-12T07:31:11.036544+00:00"
+    "execute_target_utc": "2026-12-18T20:45:07.290726+00:00"
   },
   "execute_target_utc": null,
   "last_deep_research_gw": 14,

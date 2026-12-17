@@ -1,0 +1,40 @@
+{
+  "gw": 16,
+  "approved_transfers": [
+    {
+      "element_in": 586,
+      "name_in": "Mendy",
+      "purchase_price": 41,
+      "element_out": 31,
+      "name_out": "Konsa",
+      "selling_price": 46,
+      "position": 2
+    }
+  ],
+  "approved_chip": null,
+  "expected_net_gain": 7.3,
+  "expected_gross_gain": 7.3,
+  "hit_count": 0,
+  "captain": {
+    "element": 183,
+    "name": "Rudoni",
+    "xpts": 6.33
+  },
+  "vice": {
+    "element": 366,
+    "name": "Wirtz",
+    "xpts": 5.06
+  },
+  "reasoning": "Planner proposes 1 transfer(s) worth +7.30 xPts gross over 6 GWs (+7.30 net of 0 hit(s)). NOTE: Bogle is flagged urgent (5 yellow cards \u2014 1-match suspension.) but the optimiser kept them \u2014 benched or judged still worth holding.",
+  "transfer_plan_kind": "ordinary",
+  "execution_plan_version": 4,
+  "model_health": {
+    "loaded": true,
+    "inference_ok": true,
+    "error": null
+  },
+  "requires_replan": false,
+  "wildcard_validation_errors": [],
+  "wildcard_validated": false,
+  "vetoed_element_ids": []
+}
