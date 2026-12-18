@@ -1,7 +1,7 @@
 {
   "last_analyzed_gw": 15,
   "last_simulated_gw": 16,
-  "last_executed_gw": 14,
+  "last_executed_gw": 16,
   "approved_plan": {
     "gw": 16,
     "approved_transfers": [
@@ -318,134 +318,8 @@
   },
   "execute_target_utc": null,
   "last_deep_research_gw": 14,
-  "research_ideas": [
-    {
-      "action": "transfer_in",
-      "element": 346,
-      "name": "Calvert-Lewin",
-      "reason": "Top-100 smart money: 9/10 managers hold (90%), ep_next 7.8",
-      "priority": 0.4
-    },
-    {
-      "action": "transfer_in",
-      "element": 566,
-      "name": "Silva",
-      "reason": "Top-100 smart money: 7/10 managers hold (70%), ep_next 5.0",
-      "priority": 0.4
-    },
-    {
-      "action": "transfer_out",
-      "element": 31,
-      "name": "Konsa",
-      "reason": "Top-100 avoid: ep_next only 2.6, 21.8% overall ownership \u2014 likely liability",
-      "priority": 0.3
-    },
-    {
-      "action": "transfer_out",
-      "element": 330,
-      "name": "Bogle",
-      "reason": "Top-100 avoid: ep_next only 2.8, 11.8% overall ownership \u2014 likely liability",
-      "priority": 0.3
-    },
-    {
-      "action": "transfer_out",
-      "element": 166,
-      "name": "N.Jackson",
-      "reason": "Top-100 avoid: ep_next only 3.6, 33.4% overall ownership \u2014 likely liability",
-      "priority": 0.3
-    }
-  ],
+  "research_ideas": [],
   "signing_ideas": [],
-  "executed_transfers": {
-    "gw": 16,
-    "pairs": [
-      "31->586"
-    ]
-  },
-  "idea_list": [
-    {
-      "action": "transfer_out",
-      "element": 330,
-      "name": "Bogle",
-      "reason": "5 yellow cards \u2014 1-match suspension.",
-      "priority": 0.9
-    },
-    {
-      "action": "transfer_in",
-      "element": 60,
-      "name": "Hill",
-      "reason": "Replacement for Bogle: DEF \u00a35.9m, xPts 7.00, GW16 FDR 2.0.",
-      "priority": 0.81
-    },
-    {
-      "action": "transfer_in",
-      "element": 445,
-      "name": "Thiaw",
-      "reason": "Replacement for Bogle: DEF \u00a34.9m, xPts 6.00, GW16 FDR 4.0.",
-      "priority": 0.81
-    },
-    {
-      "action": "transfer_in",
-      "element": 539,
-      "name": "O'Nien",
-      "reason": "Replacement for Bogle: DEF \u00a33.9m, xPts 5.60, GW16 FDR 2.0.",
-      "priority": 0.81
-    },
-    {
-      "action": "transfer_out",
-      "element": 170,
-      "name": "Emegha",
-      "reason": "Hamstring injury - 50% chance of playing",
-      "priority": 0.45
-    },
-    {
-      "action": "transfer_in",
-      "element": 346,
-      "name": "Calvert-Lewin",
-      "reason": "Replacement for Emegha: FWD \u00a36.4m, xPts 6.60, GW16 FDR 2.0.",
-      "priority": 0.405
-    },
-    {
-      "action": "transfer_in",
-      "element": 223,
-      "name": "Mateta",
-      "reason": "Replacement for Emegha: FWD \u00a36.4m, xPts 6.60, GW16 FDR 3.0.",
-      "priority": 0.405
-    },
-    {
-      "action": "transfer_in",
-      "element": 271,
-      "name": "Muniz",
-      "reason": "Replacement for Emegha: FWD \u00a35.3m, xPts 5.80, GW16 FDR 4.0.",
-      "priority": 0.405
-    },
-    {
-      "action": "transfer_out",
-      "element": 183,
-      "name": "Rudoni",
-      "reason": "Scored 2 vs 7.3 expected in GW15 (delta -5.3).",
-      "priority": 0.266
-    },
-    {
-      "action": "transfer_in",
-      "element": 453,
-      "name": "Barnes",
-      "reason": "Replacement for Rudoni: MID \u00a36.5m, xPts 7.20, GW16 FDR 4.0.",
-      "priority": 0.239
-    },
-    {
-      "action": "transfer_in",
-      "element": 95,
-      "name": "O.Dango",
-      "reason": "Replacement for Rudoni: MID \u00a36.3m, xPts 7.00, GW16 FDR 3.0.",
-      "priority": 0.239
-    },
-    {
-      "action": "transfer_in",
-      "element": 86,
-      "name": "Lewis-Potter",
-      "reason": "Replacement for Rudoni: MID \u00a35.6m, xPts 6.40, GW16 FDR 3.0.",
-      "priority": 0.239
-    }
-  ]
+  "executed_transfers": {},
+  "idea_list": []
 }
