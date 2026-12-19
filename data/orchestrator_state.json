@@ -321,5 +321,13 @@
   "research_ideas": [],
   "signing_ideas": [],
   "executed_transfers": {},
-  "idea_list": []
+  "idea_list": [
+    {
+      "action": "transfer_out",
+      "element": 170,
+      "name": "Emegha",
+      "reason": "Hamstring injury - Unknown return date",
+      "priority": 1.0
+    }
+  ]
 }
