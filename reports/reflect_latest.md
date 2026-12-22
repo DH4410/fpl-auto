@@ -1,39 +1,39 @@
-# FPL Auto — GW15 Post-Match Reflection
+# FPL Auto — GW16 Post-Match Reflection
 
-*Generated: 2026-12-16 01:53 UTC*
-*Active chip: 3xc*
+*Generated: 2026-12-22 18:43 UTC*
+
 
 ## Summary
 
 | Metric | Value |
 |--------|------:|
-| Actual GW Points | **49** |
+| Actual GW Points | **62** |
 | Predicted (xPts) | 0.0 |
-| Difference | +49.0 |
+| Difference | +62.0 |
 
 ## Player Breakdown
 
 | Player | Pos | Pts | xPts | Diff | Stats |
 |--------|-----|----:|-----:|-----:|-------|
-| Tzolakis | GKP | 10 | — | — | 90m CS +3b |
-| Gabriel | DEF | 2 | 0.00 | +2.0 | 90m |
-| De Cuyper | DEF | 2 | — | — | 90m |
-| Vuskovic | DEF | 4 | — | — | 90m |
-| Groß | MID | 10 | 0.00 | +10.0 | 90m 1G +3b |
-| Rudoni © | MID | 6 | — | — | 90m |
-| Wirtz | MID | 3 | — | — | 90m CS |
-| Szoboszlai | MID | 3 | 0.00 | +3.0 | 90m CS |
+| Tzolakis | GKP | 0 | — | — | 90m |
+| Gabriel | DEF | 3 | 0.00 | +3.0 | 90m 1A |
+| De Cuyper | DEF | 14 | — | — | 86m 2A CS +2b |
+| Bogle | DEF | 7 | — | — | 90m CS +1b |
+| Mendy | DEF | 3 | — | — | 90m |
+| Groß | MID | 8 | 0.00 | +8.0 | 90m 1G CS |
+| Rudoni © | MID | 4 | — | — | 63m |
+| Wirtz ® | MID | 6 | — | — | 90m 1A +1b |
+| Szoboszlai | MID | 2 | 0.00 | +2.0 | 77m |
 | Gibbs-White | MID | 2 | — | — | 90m |
-| Emegha ® | FWD | 1 | — | — | 25m |
-| Haaland | FWD | 6 | — | — | 90m 1G |
+| Haaland | FWD | 13 | — | — | 90m 2G +3b |
 | *— Bench —* | | | | | |
-| Trafford (B) | GKP | 0 | — | — | 90m CS +3b |
-| Evanilson (B) | FWD | 0 | — | — | 71m |
-| Bogle (B) | DEF | 0 | — | — | 90m CS |
-| Konsa (B) | DEF | 0 | — | — | 0m |
+| Trafford (B) | GKP | 0 | — | — | 90m CS |
+| Evanilson (B) | FWD | 0 | — | — | 64m CS |
+| Vuskovic (B) | DEF | 0 | — | — | 90m CS |
+| Emegha (B) | FWD | 0 | — | — | 0m |
 
 ## Notes
 
 - Predicted values are blended xPts from the pre-GW ML model (40% model + 60% FPL ep_next).
 - Predictions currently only available for GW1 squad; later GWs will add per-GW reports.
-- To get transfer recommendations for next GW, run `python scripts/post_gw.py --gw 16` locally.
+- To get transfer recommendations for next GW, run `python scripts/post_gw.py --gw 17` locally.
