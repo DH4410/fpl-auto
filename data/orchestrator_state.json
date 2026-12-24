@@ -1,36 +1,36 @@
 {
   "last_analyzed_gw": 16,
-  "last_simulated_gw": 16,
+  "last_simulated_gw": 17,
   "last_executed_gw": 16,
   "approved_plan": {
-    "gw": 16,
+    "gw": 17,
     "approved_transfers": [
       {
-        "element_in": 586,
-        "name_in": "Mendy",
-        "purchase_price": 41,
-        "element_out": 31,
-        "name_out": "Konsa",
-        "selling_price": 46,
-        "position": 2
+        "element_in": 453,
+        "name_in": "Barnes",
+        "purchase_price": 66,
+        "element_out": 183,
+        "name_out": "Rudoni",
+        "selling_price": 50,
+        "position": 3
       }
     ],
     "approved_chip": null,
-    "expected_net_gain": 7.3,
-    "expected_gross_gain": 7.3,
+    "expected_net_gain": 17.65,
+    "expected_gross_gain": 17.65,
     "hit_count": 0,
     "captain": {
-      "element": 183,
-      "name": "Rudoni",
-      "xpts": 6.33
+      "element": 453,
+      "name": "Barnes",
+      "xpts": 6.1
     },
     "vice": {
-      "element": 366,
-      "name": "Wirtz",
-      "xpts": 5.06
+      "element": 411,
+      "name": "Haaland",
+      "xpts": 5.91
     },
-    "reasoning": "Planner proposes 1 transfer(s) worth +7.30 xPts gross over 6 GWs (+7.30 net of 0 hit(s)). NOTE: Bogle is flagged urgent (5 yellow cards \u2014 1-match suspension.) but the optimiser kept them \u2014 benched or judged still worth holding.",
-    "transfer_plan_kind": "ordinary",
+    "reasoning": "Planner proposes 1 transfer(s) worth +17.65 xPts gross over 6 GWs (+17.65 net of 0 hit(s)). NOTE: Bogle is flagged urgent (5 yellow cards \u2014 1-match suspension.) but the optimiser kept them \u2014 benched or judged still worth holding. NOTE: Emegha is flagged urgent (Hamstring injury - Unknown return date) but the optimiser kept them \u2014 benched or judged still worth holding.",
+    "transfer_plan_kind": "ordinary_no_hit_counterfactual",
     "execution_plan_version": 4,
     "model_health": {
       "loaded": true,
@@ -49,19 +49,19 @@
         "is_vice_captain": false
       },
       {
-        "element": 4,
+        "element": 115,
         "position": 2,
         "is_captain": false,
         "is_vice_captain": false
       },
       {
-        "element": 115,
+        "element": 330,
         "position": 3,
         "is_captain": false,
         "is_vice_captain": false
       },
       {
-        "element": 330,
+        "element": 504,
         "position": 4,
         "is_captain": false,
         "is_vice_captain": false
@@ -79,21 +79,21 @@
         "is_vice_captain": false
       },
       {
-        "element": 183,
+        "element": 366,
         "position": 7,
-        "is_captain": true,
+        "is_captain": false,
         "is_vice_captain": false
       },
       {
-        "element": 366,
+        "element": 368,
         "position": 8,
         "is_captain": false,
-        "is_vice_captain": true
+        "is_vice_captain": false
       },
       {
-        "element": 368,
+        "element": 453,
         "position": 9,
-        "is_captain": false,
+        "is_captain": true,
         "is_vice_captain": false
       },
       {
@@ -106,7 +106,7 @@
         "element": 411,
         "position": 11,
         "is_captain": false,
-        "is_vice_captain": false
+        "is_vice_captain": true
       },
       {
         "element": 385,
@@ -115,13 +115,13 @@
         "is_vice_captain": false
       },
       {
-        "element": 79,
+        "element": 4,
         "position": 13,
         "is_captain": false,
         "is_vice_captain": false
       },
       {
-        "element": 504,
+        "element": 79,
         "position": 14,
         "is_captain": false,
         "is_vice_captain": false
@@ -135,23 +135,6 @@
     ],
     "entry_id": 2330027,
     "source_squad_signature": [
-      4,
-      31,
-      79,
-      115,
-      124,
-      170,
-      183,
-      330,
-      366,
-      368,
-      385,
-      411,
-      480,
-      504,
-      572
-    ],
-    "target_squad_signature": [
       4,
       79,
       115,
@@ -168,20 +151,28 @@
       572,
       586
     ],
+    "target_squad_signature": [
+      4,
+      79,
+      115,
+      124,
+      170,
+      330,
+      366,
+      368,
+      385,
+      411,
+      453,
+      480,
+      504,
+      572,
+      586
+    ],
     "planning_news_guard": [
       {
         "element": 4,
         "status": "a",
         "chance_next_round": null,
-        "news": "",
-        "can_select": true,
-        "can_transact": true,
-        "removed": false
-      },
-      {
-        "element": 31,
-        "status": "a",
-        "chance_next_round": 100,
         "news": "",
         "can_select": true,
         "can_transact": true,
@@ -225,9 +216,9 @@
       },
       {
         "element": 183,
-        "status": "a",
-        "chance_next_round": 100,
-        "news": "",
+        "status": "d",
+        "chance_next_round": 75,
+        "news": "Shoulder injury - 75% chance of playing",
         "can_select": true,
         "can_transact": true,
         "removed": false
@@ -278,6 +269,15 @@
         "removed": false
       },
       {
+        "element": 453,
+        "status": "a",
+        "chance_next_round": null,
+        "news": "",
+        "can_select": true,
+        "can_transact": true,
+        "removed": false
+      },
+      {
         "element": 480,
         "status": "a",
         "chance_next_round": 100,
@@ -314,7 +314,7 @@
         "removed": false
       }
     ],
-    "execute_target_utc": "2026-12-18T20:45:07.290726+00:00"
+    "execute_target_utc": "2026-12-26T03:27:57.043229+00:00"
   },
   "execute_target_utc": null,
   "last_deep_research_gw": 16,
