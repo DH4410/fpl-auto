@@ -1,6 +1,6 @@
-# FPL Season Plan — GW17
+# FPL Season Plan — GW18
 
-*Generated 2026-12-24 23:54 UTC — advisory only, no transfers executed*
+*Generated 2026-12-28 15:32 UTC — advisory only, no transfers executed*
 
 ---
 
@@ -14,12 +14,12 @@ All predictions run locally — no external AI APIs are called. GitHub Actions f
 
 ---
 
-## Immediate Action — GW17
+## Immediate Action — GW18
 
-**Captain:** Barnes (6.10 xPts → 12.20 effective with double)  
-**Vice:** Haaland (5.91 xPts)  
-**Transfer:** OUT Rudoni (£5.0m) → IN Barnes (£6.6m)  
-**Bank after:** £1.6m  
+**Captain:** Manzambi (6.30 xPts → 12.60 effective with double)  
+**Vice:** Haaland (6.16 xPts)  
+**Transfer:** OUT Gibbs-White (£7.9m) → IN Manzambi (£6.3m)  
+**Bank after:** £3.2m  
 **FT next GW:** 1  
 
 ---
@@ -28,86 +28,86 @@ All predictions run locally — no external AI APIs are called. GitHub Actions f
 
 ### Starting XI
 
-- **Tzolakis** (GKP, £4.7m): 4.50 xPts for GW17, ranked #2/15 among GKPs in candidate pool. Hull City fixture. P(start) 90%.
-- **Bogle** (DEF, £4.9m): 3.02 xPts for GW17, ranked #20/42 among DEFs in candidate pool. Leeds fixture. P(start) 90%.
-- **De Cuyper** (DEF, £5.8m): 4.23 xPts for GW17, ranked #7/42 among DEFs in candidate pool. Brighton fixture. P(start) 90%.
-- **Mendy** (DEF, £4.1m): 4.50 xPts for GW17, ranked #5/42 among DEFs in candidate pool. Hull City fixture. P(start) 90%.
-- **Vuskovic** (DEF, £5.6m): 3.55 xPts for GW17, ranked #14/42 among DEFs in candidate pool. Brighton fixture. P(start) 90%.
-- **Barnes** (MID, £6.6m) [**CAPTAIN**]: Highest projected return in the squad: 6.10 xPts (12.19 effective with captain double). Ranked #3/74 among MIDs in the 150-player candidate pool. Captain is always the highest-xPts player in the XI.
-- **Gibbs-White** (MID, £8.0m): 4.15 xPts for GW17, ranked #11/74 among MIDs in candidate pool. Nott'm Forest fixture. P(start) 90%.
-- **Groß** (MID, £6.4m): 4.32 xPts for GW17, ranked #9/74 among MIDs in candidate pool. Brighton fixture. P(start) 90%.
-- **Szoboszlai** (MID, £6.9m): 3.26 xPts for GW17, ranked #26/74 among MIDs in candidate pool. Liverpool fixture. P(start) 90%.
-- **Wirtz** (MID, £8.1m): 3.95 xPts for GW17, ranked #15/74 among MIDs in candidate pool. Liverpool fixture. P(start) 90%.
-- **Haaland** (FWD, £15.9m) [**Vice**]: 5.91 xPts for GW17, ranked #1/19 among FWDs in candidate pool. Man City fixture. P(start) 90%.
+- **Tzolakis** (GKP, £4.7m): 4.32 xPts for GW18, ranked #2/16 among GKPs in candidate pool. Hull City fixture. P(start) 90%.
+- **Bogle** (DEF, £4.9m): 3.10 xPts for GW18, ranked #22/45 among DEFs in candidate pool. Leeds fixture. P(start) 90%.
+- **De Cuyper** (DEF, £5.8m): 4.41 xPts for GW18, ranked #1/45 among DEFs in candidate pool. Brighton fixture. P(start) 90%.
+- **Gabriel** (DEF, £8.4m): 2.88 xPts for GW18, ranked #28/45 among DEFs in candidate pool. Arsenal fixture. P(start) 90%.
+- **Vuskovic** (DEF, £5.6m): 3.83 xPts for GW18, ranked #7/45 among DEFs in candidate pool. Brighton fixture. P(start) 90%.
+- **Barnes** (MID, £6.7m): 5.50 xPts for GW18, ranked #3/71 among MIDs in candidate pool. Newcastle fixture. P(start) 90%.
+- **Groß** (MID, £6.4m): 4.16 xPts for GW18, ranked #6/71 among MIDs in candidate pool. Brighton fixture. P(start) 90%.
+- **Manzambi** (MID, £6.3m) [**CAPTAIN**]: Highest projected return in the squad: 6.30 xPts (12.60 effective with captain double). Ranked #2/71 among MIDs in the 150-player candidate pool. Captain is always the highest-xPts player in the XI.
+- **Szoboszlai** (MID, £6.9m): 3.99 xPts for GW18, ranked #8/71 among MIDs in candidate pool. Liverpool fixture. P(start) 90%.
+- **Wirtz** (MID, £8.1m): 3.47 xPts for GW18, ranked #18/71 among MIDs in candidate pool. Liverpool fixture. P(start) 90%.
+- **Haaland** (FWD, £15.9m) [**Vice**]: 6.16 xPts for GW18, ranked #1/18 among FWDs in candidate pool. Man City fixture. P(start) 90%.
 
 ### Bench
 
 *Bench picks are weighted at 10% in the MILP objective. The optimizer intentionally spends budget on the starting XI and uses bench slots for legal squad shape.*
 
-- **Gabriel** (DEF, £8.3m): 2.75 xPts. Budget saved here funds the premium XI picks.
-- **Evanilson** (FWD, £6.7m): 2.53 xPts. Budget saved here funds the premium XI picks.
+- **Evanilson** (FWD, £6.6m): 2.19 xPts. Budget saved here funds the premium XI picks.
 - **Emegha** (FWD, £4.9m): 0.00 xPts. Budget saved here funds the premium XI picks.
-- **Trafford** (GKP, £5.2m): 4.15 xPts. Budget saved here funds the premium XI picks.
+- **Trafford** (GKP, £5.2m): 3.90 xPts. Budget saved here funds the premium XI picks.
+- **Mendy** (DEF, £4.1m): 1.34 xPts. Budget saved here funds the premium XI picks.
 
 ---
 
 ## Transfer Decision
 
-**OUT:** Rudoni (£5.0m, 1.90 xPts GW17)
-**IN:** Barnes (£6.6m, 6.10 xPts GW17)
-**Net this week:** +4.20 xPts
+**OUT:** Gibbs-White (£7.9m, 2.76 xPts GW18)
+**IN:** Manzambi (£6.3m, 6.30 xPts GW18)
+**Net this week:** +3.54 xPts
 
-Barnes projects 6.10 xPts vs Rudoni's 1.90 — a 4.20 xPts improvement this GW alone. The MILP confirmed this swap also improves the full 6-GW plan after accounting for future fixtures and the value of free transfers.
+Manzambi projects 6.30 xPts vs Gibbs-White's 2.76 — a 3.54 xPts improvement this GW alone. The MILP confirmed this swap also improves the full 6-GW plan after accounting for future fixtures and the value of free transfers.
 
 ---
 
 ## Players We Considered But Didn't Pick
 
-### GW16 Standout Performers — Why They're Not In Your Squad
+### GW17 Standout Performers — Why They're Not In Your Squad
 
 *(A big GW score doesn't automatically trigger a transfer — the bot's 6-GW forward model uses EWMA form features that smooth out single-match spikes. One hot game shifts the model's view less than you'd expect.)*
 
-- **Gomez** (MID, Brighton): **16 pts in GW16** (2 goals, clean sheet). Not transferred in — The 3-player Brighton cap is already maxed in the squad. Bringing them in would mean dropping another Brighton player, which the MILP found to be a worse 6-GW outcome.
-- **Alysson** (MID, Aston Villa): **15 pts in GW16** (2 goals, clean sheet). Not transferred in — Forward projection 5.46 xPts (ranked #6 overall) is competitive, but bringing them in at £5.1m would require dropping a player the MILP values more over the full 6-GW horizon.
-- **Gakpo** (MID, Liverpool): **15 pts in GW16** (2 goals). Not transferred in — Forward projection 3.30 xPts (ranked #52 overall) is competitive, but bringing them in at £7.0m would require dropping a player the MILP values more over the full 6-GW horizon.
-- **B.Fernandes** (MID, Man Utd): **15 pts in GW16** (2 goals). Not transferred in — Forward projection 6.94 xPts (ranked #1 overall) is competitive, but bringing them in at £11.7m would require dropping a player the MILP values more over the full 6-GW horizon.
-- **Osorio** (MID, Crystal Palace): **13 pts in GW16** (2 goals). Not transferred in — Forward projection 5.94 xPts (ranked #4 overall) is competitive, but bringing them in at £5.4m would require dropping a player the MILP values more over the full 6-GW horizon.
-- **Manzambi** (MID, Aston Villa): **11 pts in GW16** (2 assists, clean sheet). Not transferred in — Forward projection 6.12 xPts (ranked #2 overall) is competitive, but bringing them in at £6.2m would require dropping a player the MILP values more over the full 6-GW horizon.
-- **James** (MID, Leeds): **11 pts in GW16** (1 goal, 1 assist). Not transferred in — Their 6-GW projected return sits outside the top-150 candidate pool. The EWMA model hasn't built enough forward-looking form from this performance to move them into contention yet.
-- **Calvert-Lewin** (FWD, Leeds): **11 pts in GW16** (2 goals, clean sheet). Not transferred in — Forward projection 3.57 xPts (ranked #41 overall) is competitive, but bringing them in at £6.5m would require dropping a player the MILP values more over the full 6-GW horizon.
-- **Silva** (DEF, Bournemouth): **10 pts in GW16** (1 goal). Not transferred in — Forward projection 4.68 xPts (ranked #11 overall) is competitive, but bringing them in at £5.3m would require dropping a player the MILP values more over the full 6-GW horizon.
+- **João Pedro** (FWD, Chelsea): **17 pts in GW17** (3 goals, clean sheet). Not transferred in — Forward projection 1.27 xPts (ranked #141 overall) is competitive, but bringing them in at £7.7m would require dropping a player the MILP values more over the full 6-GW horizon.
+- **Hinshelwood** (MID, Brighton): **16 pts in GW17** (2 goals, clean sheet). Not transferred in — The 3-player Brighton cap is already maxed in the squad. Bringing them in would mean dropping another Brighton player, which the MILP found to be a worse 6-GW outcome.
+- **N.Angulo** (MID, Sunderland): **12 pts in GW17** (1 goal, clean sheet). Not transferred in — Their 6-GW projected return sits outside the top-150 candidate pool. The EWMA model hasn't built enough forward-looking form from this performance to move them into contention yet.
+- **Kostoulas** (FWD, Brighton): **11 pts in GW17** (1 goal, 1 assist, clean sheet). Not transferred in — The 3-player Brighton cap is already maxed in the squad. Bringing them in would mean dropping another Brighton player, which the MILP found to be a worse 6-GW outcome.
+- **Rashford** (MID, Man Utd): **11 pts in GW17** (1 goal, clean sheet). Not transferred in — Forward projection 3.48 xPts (ranked #39 overall) is competitive, but bringing them in at £6.8m would require dropping a player the MILP values more over the full 6-GW horizon.
+- **Ouattara** (DEF, Ipswich Town): **11 pts in GW17** (clean sheet). Not transferred in — Their 6-GW projected return sits outside the top-150 candidate pool. The EWMA model hasn't built enough forward-looking form from this performance to move them into contention yet.
+- **Van den Berg** (DEF, Brentford): **10 pts in GW17** (clean sheet, DEFCON bonus (16 CBIT)). Not transferred in — Forward projection 3.34 xPts (ranked #48 overall) is competitive, but bringing them in at £4.9m would require dropping a player the MILP values more over the full 6-GW horizon.
+- **Gusto** (DEF, Chelsea): **10 pts in GW17** (1 assist, clean sheet). Not transferred in — Their 6-GW projected return sits outside the top-150 candidate pool. The EWMA model hasn't built enough forward-looking form from this performance to move them into contention yet.
+- **Kinsky** (GKP, Spurs): **10 pts in GW17** (clean sheet, 3 saves). Not transferred in — Forward projection: 3.83 xPts for GW18 (ranked #24 overall). This is below our lowest-ranked GKP in the squad (3.90 xPts). The EWMA form model smooths over single-match spikes — a big GW shifts the average less than the raw score suggests.
 
 ### Highest-Projected Players Not In Your Squad
 
 - **B.Fernandes** (MID, Man Utd, £11.7m, 6.94 xPts): ranked #1 overall. £11.7m is hard to fit within £100m without dropping a player the MILP values more over 6 GWs.
-- **Manzambi** (MID, Aston Villa, £6.2m, 6.12 xPts): ranked #2 overall. £6.2m is hard to fit within £100m without dropping a player the MILP values more over 6 GWs.
-- **Osorio** (MID, Crystal Palace, £5.4m, 5.94 xPts): ranked #4 overall. £5.4m is hard to fit within £100m without dropping a player the MILP values more over 6 GWs.
-- **Alysson** (MID, Aston Villa, £5.1m, 5.46 xPts): ranked #6 overall. £5.1m is hard to fit within £100m without dropping a player the MILP values more over 6 GWs.
-- **O.Dango** (MID, Brentford, £6.4m, 5.09 xPts): ranked #7 overall. £6.4m is hard to fit within £100m without dropping a player the MILP values more over 6 GWs.
-- **Elvedi** (DEF, Leeds, £4.5m, 5.04 xPts): ranked #8 overall. £4.5m is hard to fit within £100m without dropping a player the MILP values more over 6 GWs.
-- **Muharemović** (DEF, Leeds, £5.5m, 4.86 xPts): ranked #9 overall. £5.5m is hard to fit within £100m without dropping a player the MILP values more over 6 GWs.
-- **Hall** (DEF, Newcastle, £5.2m, 4.85 xPts): ranked #10 overall. £5.2m is hard to fit within £100m without dropping a player the MILP values more over 6 GWs.
+- **Osorio** (MID, Crystal Palace, £5.4m, 5.13 xPts): ranked #5 overall. £5.4m is hard to fit within £100m without dropping a player the MILP values more over 6 GWs.
+- **Verbruggen** (GKP, Brighton, £5.0m, 4.86 xPts): ranked #6 overall. 3-player Brighton cap is maxed.
+- **Maddison** (MID, Spurs, £6.3m, 4.47 xPts): ranked #7 overall. £6.3m is hard to fit within £100m without dropping a player the MILP values more over 6 GWs.
+- **Hall** (DEF, Newcastle, £5.2m, 4.41 xPts): ranked #9 overall. £5.2m is hard to fit within £100m without dropping a player the MILP values more over 6 GWs.
+- **Calvert-Lewin** (FWD, Leeds, £6.5m, 4.35 xPts): ranked #10 overall. £6.5m is hard to fit within £100m without dropping a player the MILP values more over 6 GWs.
+- **Silva** (DEF, Bournemouth, £5.3m, 4.23 xPts): ranked #12 overall. £5.3m is hard to fit within £100m without dropping a player the MILP values more over 6 GWs.
+- **Thomas-Asante** (FWD, Coventry City, £5.0m, 4.14 xPts): ranked #15 overall. £5.0m is hard to fit within £100m without dropping a player the MILP values more over 6 GWs.
 
 ---
 
 ## GW-by-GW Plan
 
-|   GW | Transfers              | Chip   | Captain   | Vice    |   XI xPts |   Bench xPts |   Hits |   FT→ | Bank   |
-|-----:|:-----------------------|:-------|:----------|:--------|----------:|-------------:|-------:|------:|:-------|
-|   17 | Barnes ← Rudoni        | —      | Barnes    | Haaland |     53.59 |         9.43 |      0 |     1 | £1.6m  |
-|   18 | Calvert-Lewin ← Emegha | —      | Barnes    | Haaland |     62.71 |        16.96 |      0 |     1 | £0.0m  |
-|   19 | Manzambi ← Szoboszlai  | —      | Groß      | Haaland |     64    |        16.69 |      0 |     1 | £0.6m  |
-|   20 | Roll                   | —      | Barnes    | Groß    |     59.41 |        14.59 |      0 |     2 | £0.6m  |
-|   21 | Roll                   | —      | Haaland   | Barnes  |     63    |        14.49 |      0 |     3 | £0.6m  |
-|   22 | Roll                   | —      | Manzambi  | Haaland |     58.1  |        16.09 |      0 |     4 | £0.6m  |
+|   GW | Transfers              | Chip   | Captain   | Vice      |   XI xPts |   Bench xPts |   Hits |   FT→ | Bank   |
+|-----:|:-----------------------|:-------|:----------|:----------|----------:|-------------:|-------:|------:|:-------|
+|   18 | Manzambi ← Gibbs-White | —      | Manzambi  | Haaland   |     54.42 |         7.44 |      0 |     1 | £3.2m  |
+|   19 | N.Jackson ← Emegha     | —      | Haaland   | De Cuyper |     64.57 |        14.6  |      0 |     1 | £1.1m  |
+|   20 | Van Hecke ← Mendy      | —      | Haaland   | Groß      |     60.26 |        13.91 |      0 |     1 | £0.1m  |
+|   21 | Roll                   | —      | Haaland   | Barnes    |     64.44 |        15.78 |      0 |     2 | £0.1m  |
+|   22 | Roll                   | —      | Manzambi  | N.Jackson |     59.39 |        15.44 |      0 |     3 | £0.1m  |
+|   23 | Roll                   | —      | Manzambi  | N.Jackson |     62.59 |        15.88 |      0 |     4 | £0.1m  |
 
 ---
 
-## Starting XI — GW17
+## Starting XI — GW18
 
 **GKP:** **Tzolakis**  
-**DEF:** **De Cuyper** | **Bogle** | **Vuskovic** | **Mendy**  
-**MID:** **Groß** | **Wirtz** | **Szoboszlai** | **Barnes**(C) | **Gibbs-White**  
+**DEF:** **Gabriel** | **De Cuyper** | **Bogle** | **Vuskovic**  
+**MID:** **Manzambi**(C) | **Groß** | **Wirtz** | **Szoboszlai** | **Barnes**  
 **FWD:** **Haaland**  
 
-**Bench:** Gabriel | Evanilson | Emegha | Trafford
+**Bench:** Evanilson | Emegha | Trafford | Mendy

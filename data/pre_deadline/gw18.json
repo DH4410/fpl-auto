@@ -1,0 +1,40 @@
+{
+  "gw": 18,
+  "approved_transfers": [
+    {
+      "element_in": 53,
+      "name_in": "Manzambi",
+      "purchase_price": 63,
+      "element_out": 480,
+      "name_out": "Gibbs-White",
+      "selling_price": 79,
+      "position": 3
+    }
+  ],
+  "approved_chip": null,
+  "expected_net_gain": 13.1,
+  "expected_gross_gain": 13.1,
+  "hit_count": 0,
+  "captain": {
+    "element": 53,
+    "name": "Manzambi",
+    "xpts": 6.3
+  },
+  "vice": {
+    "element": 411,
+    "name": "Haaland",
+    "xpts": 6.16
+  },
+  "reasoning": "Planner proposes 1 transfer(s) worth +13.10 xPts gross over 6 GWs (+13.10 net of 0 hit(s)). NOTE: Emegha is flagged urgent (Hamstring injury - Unknown return date) but the optimiser kept them \u2014 benched or judged still worth holding. NOTE: Mendy is flagged urgent (Thigh injury - 75% chance of playing) but the optimiser kept them \u2014 benched or judged still worth holding.",
+  "transfer_plan_kind": "ordinary_no_hit_counterfactual",
+  "execution_plan_version": 4,
+  "model_health": {
+    "loaded": true,
+    "inference_ok": true,
+    "error": null
+  },
+  "requires_replan": false,
+  "wildcard_validation_errors": [],
+  "wildcard_validated": false,
+  "vetoed_element_ids": []
+}
