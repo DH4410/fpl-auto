@@ -1,5 +1,5 @@
 {
-  "last_analyzed_gw": 16,
+  "last_analyzed_gw": 17,
   "last_simulated_gw": 18,
   "last_executed_gw": 18,
   "approved_plan": {
@@ -321,5 +321,118 @@
   "research_ideas": [],
   "signing_ideas": [],
   "executed_transfers": {},
-  "idea_list": []
+  "idea_list": [
+    {
+      "action": "transfer_out",
+      "element": 330,
+      "name": "Bogle",
+      "reason": "5 yellow cards \u2014 1-match suspension.",
+      "priority": 0.9
+    },
+    {
+      "action": "transfer_out",
+      "element": 170,
+      "name": "Emegha",
+      "reason": "Hamstring injury - Unknown return date",
+      "priority": 0.9
+    },
+    {
+      "action": "transfer_in",
+      "element": 534,
+      "name": "Hume",
+      "reason": "Replacement for Bogle: DEF \u00a34.2m, xPts 7.00, GW18 FDR 3.0.",
+      "priority": 0.81
+    },
+    {
+      "action": "transfer_in",
+      "element": 113,
+      "name": "F.Kad\u0131o\u011flu",
+      "reason": "Replacement for Bogle: DEF \u00a34.3m, xPts 6.00, GW18 FDR 3.0.",
+      "priority": 0.81
+    },
+    {
+      "action": "transfer_in",
+      "element": 539,
+      "name": "O'Nien",
+      "reason": "Replacement for Bogle: DEF \u00a33.9m, xPts 6.00, GW18 FDR 3.0.",
+      "priority": 0.81
+    },
+    {
+      "action": "transfer_in",
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "reason": "Replacement for Emegha: FWD \u00a36.5m, xPts 6.00, GW18 FDR 3.0.",
+      "priority": 0.81
+    },
+    {
+      "action": "transfer_in",
+      "element": 138,
+      "name": "Kostoulas",
+      "reason": "Replacement for Emegha: FWD \u00a35.4m, xPts 4.80, GW18 FDR 3.0.",
+      "priority": 0.81
+    },
+    {
+      "action": "transfer_in",
+      "element": 634,
+      "name": "Fernandez-Pardo",
+      "reason": "Replacement for Emegha: FWD \u00a35.8m, xPts 4.60, GW18 FDR 2.0.",
+      "priority": 0.81
+    },
+    {
+      "action": "transfer_out",
+      "element": 586,
+      "name": "Mendy",
+      "reason": "Thigh injury - 75% chance of playing",
+      "priority": 0.225
+    },
+    {
+      "action": "transfer_out",
+      "element": 453,
+      "name": "Barnes",
+      "reason": "Scored 2 vs 6.1 expected in GW17 (delta -4.1).",
+      "priority": 0.205
+    },
+    {
+      "action": "transfer_in",
+      "element": 534,
+      "name": "Hume",
+      "reason": "Replacement for Mendy: DEF \u00a34.2m, xPts 7.00, GW18 FDR 3.0.",
+      "priority": 0.203
+    },
+    {
+      "action": "transfer_in",
+      "element": 113,
+      "name": "F.Kad\u0131o\u011flu",
+      "reason": "Replacement for Mendy: DEF \u00a34.3m, xPts 6.00, GW18 FDR 3.0.",
+      "priority": 0.203
+    },
+    {
+      "action": "transfer_in",
+      "element": 539,
+      "name": "O'Nien",
+      "reason": "Replacement for Mendy: DEF \u00a33.9m, xPts 6.00, GW18 FDR 3.0.",
+      "priority": 0.203
+    },
+    {
+      "action": "transfer_in",
+      "element": 127,
+      "name": "Gomez",
+      "reason": "Replacement for Barnes: MID \u00a35.1m, xPts 7.00, GW18 FDR 3.0.",
+      "priority": 0.184
+    },
+    {
+      "action": "transfer_in",
+      "element": 53,
+      "name": "Manzambi",
+      "reason": "Replacement for Barnes: MID \u00a36.3m, xPts 6.60, GW18 FDR 4.0.",
+      "priority": 0.184
+    },
+    {
+      "action": "transfer_in",
+      "element": 647,
+      "name": "Osorio",
+      "reason": "Replacement for Barnes: MID \u00a35.4m, xPts 6.00, GW18 FDR 3.0.",
+      "priority": 0.184
+    }
+  ]
 }
