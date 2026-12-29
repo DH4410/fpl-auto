@@ -1,7 +1,7 @@
 {
   "last_analyzed_gw": 16,
   "last_simulated_gw": 18,
-  "last_executed_gw": 17,
+  "last_executed_gw": 18,
   "approved_plan": {
     "gw": 18,
     "approved_transfers": [
@@ -320,26 +320,6 @@
   "last_deep_research_gw": 16,
   "research_ideas": [],
   "signing_ideas": [],
-  "executed_transfers": {
-    "gw": 18,
-    "pairs": [
-      "480->53"
-    ]
-  },
-  "idea_list": [
-    {
-      "action": "transfer_out",
-      "element": 170,
-      "name": "Emegha",
-      "reason": "Hamstring injury - Unknown return date",
-      "priority": 1.0
-    },
-    {
-      "action": "transfer_out",
-      "element": 586,
-      "name": "Mendy",
-      "reason": "Thigh injury - 75% chance of playing",
-      "priority": 1.0
-    }
-  ]
+  "executed_transfers": {},
+  "idea_list": []
 }
