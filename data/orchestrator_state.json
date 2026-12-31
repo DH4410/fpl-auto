@@ -1,5 +1,5 @@
 {
-  "last_analyzed_gw": 17,
+  "last_analyzed_gw": 18,
   "last_simulated_gw": 19,
   "last_executed_gw": 18,
   "approved_plan": {
@@ -317,8 +317,37 @@
     "execute_target_utc": "2027-01-01T17:10:21.476705+00:00"
   },
   "execute_target_utc": null,
-  "last_deep_research_gw": 16,
-  "research_ideas": [],
+  "last_deep_research_gw": 18,
+  "research_ideas": [
+    {
+      "action": "transfer_in",
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "reason": "Top-100 smart money: 19/25 managers hold (76%), ep_next 6.0",
+      "priority": 0.4
+    },
+    {
+      "action": "transfer_out",
+      "element": 586,
+      "name": "Mendy",
+      "reason": "Top-100 avoid: ep_next only 0.0, 4.0% overall ownership \u2014 likely liability",
+      "priority": 0.3
+    },
+    {
+      "action": "transfer_out",
+      "element": 170,
+      "name": "Emegha",
+      "reason": "Top-100 avoid: ep_next only 0.0, 0.4% overall ownership \u2014 likely liability",
+      "priority": 0.3
+    },
+    {
+      "action": "transfer_out",
+      "element": 79,
+      "name": "Evanilson",
+      "reason": "Top-100 avoid: ep_next only 1.8, 17.9% overall ownership \u2014 likely liability",
+      "priority": 0.3
+    }
+  ],
   "signing_ideas": [],
   "executed_transfers": {},
   "idea_list": [
@@ -337,102 +366,130 @@
       "priority": 0.9
     },
     {
+      "action": "transfer_out",
+      "element": 586,
+      "name": "Mendy",
+      "reason": "Hamstring injury - Expected back 31 Jan",
+      "priority": 0.9
+    },
+    {
+      "action": "transfer_in",
+      "element": 598,
+      "name": "Elvedi",
+      "reason": "Replacement for Bogle: DEF \u00a34.5m, xPts 6.20, GW19 FDR 3.0.",
+      "priority": 0.81
+    },
+    {
       "action": "transfer_in",
       "element": 534,
       "name": "Hume",
-      "reason": "Replacement for Bogle: DEF \u00a34.2m, xPts 7.00, GW18 FDR 3.0.",
+      "reason": "Replacement for Bogle: DEF \u00a34.2m, xPts 6.00, GW19 FDR 3.0.",
       "priority": 0.81
     },
     {
       "action": "transfer_in",
       "element": 113,
       "name": "F.Kad\u0131o\u011flu",
-      "reason": "Replacement for Bogle: DEF \u00a34.3m, xPts 6.00, GW18 FDR 3.0.",
-      "priority": 0.81
-    },
-    {
-      "action": "transfer_in",
-      "element": 539,
-      "name": "O'Nien",
-      "reason": "Replacement for Bogle: DEF \u00a33.9m, xPts 6.00, GW18 FDR 3.0.",
+      "reason": "Replacement for Bogle: DEF \u00a34.3m, xPts 5.50, GW19 FDR 2.0.",
       "priority": 0.81
     },
     {
       "action": "transfer_in",
       "element": 346,
       "name": "Calvert-Lewin",
-      "reason": "Replacement for Emegha: FWD \u00a36.5m, xPts 6.00, GW18 FDR 3.0.",
+      "reason": "Replacement for Emegha: FWD \u00a36.6m, xPts 6.00, GW19 FDR 3.0.",
       "priority": 0.81
     },
     {
       "action": "transfer_in",
       "element": 138,
       "name": "Kostoulas",
-      "reason": "Replacement for Emegha: FWD \u00a35.4m, xPts 4.80, GW18 FDR 3.0.",
+      "reason": "Replacement for Emegha: FWD \u00a35.4m, xPts 5.30, GW19 FDR 2.0.",
       "priority": 0.81
     },
     {
       "action": "transfer_in",
-      "element": 634,
-      "name": "Fernandez-Pardo",
-      "reason": "Replacement for Emegha: FWD \u00a35.8m, xPts 4.60, GW18 FDR 2.0.",
+      "element": 167,
+      "name": "Delap",
+      "reason": "Replacement for Emegha: FWD \u00a35.3m, xPts 4.70, GW19 FDR 2.0.",
       "priority": 0.81
     },
     {
-      "action": "transfer_out",
-      "element": 586,
-      "name": "Mendy",
-      "reason": "Thigh injury - 75% chance of playing",
-      "priority": 0.225
-    },
-    {
-      "action": "transfer_out",
-      "element": 453,
-      "name": "Barnes",
-      "reason": "Scored 2 vs 6.1 expected in GW17 (delta -4.1).",
-      "priority": 0.205
+      "action": "transfer_in",
+      "element": 598,
+      "name": "Elvedi",
+      "reason": "Replacement for Mendy: DEF \u00a34.5m, xPts 6.20, GW19 FDR 3.0.",
+      "priority": 0.81
     },
     {
       "action": "transfer_in",
       "element": 534,
       "name": "Hume",
-      "reason": "Replacement for Mendy: DEF \u00a34.2m, xPts 7.00, GW18 FDR 3.0.",
-      "priority": 0.203
+      "reason": "Replacement for Mendy: DEF \u00a34.2m, xPts 6.00, GW19 FDR 3.0.",
+      "priority": 0.81
     },
     {
       "action": "transfer_in",
       "element": 113,
       "name": "F.Kad\u0131o\u011flu",
-      "reason": "Replacement for Mendy: DEF \u00a34.3m, xPts 6.00, GW18 FDR 3.0.",
-      "priority": 0.203
+      "reason": "Replacement for Mendy: DEF \u00a34.3m, xPts 5.50, GW19 FDR 2.0.",
+      "priority": 0.81
+    },
+    {
+      "action": "transfer_out",
+      "element": 572,
+      "name": "Tzolakis",
+      "reason": "Scored 0 vs 4.3 expected in GW18 (delta -4.3).",
+      "priority": 0.216
+    },
+    {
+      "action": "transfer_out",
+      "element": 411,
+      "name": "Haaland",
+      "reason": "Scored 2 vs 6.2 expected in GW18 (delta -4.2).",
+      "priority": 0.208
     },
     {
       "action": "transfer_in",
-      "element": 539,
-      "name": "O'Nien",
-      "reason": "Replacement for Mendy: DEF \u00a33.9m, xPts 6.00, GW18 FDR 3.0.",
-      "priority": 0.203
+      "element": 109,
+      "name": "Verbruggen",
+      "reason": "Replacement for Tzolakis: GKP \u00a35.0m, xPts 6.30, GW19 FDR 2.0.",
+      "priority": 0.194
     },
     {
       "action": "transfer_in",
-      "element": 127,
-      "name": "Gomez",
-      "reason": "Replacement for Barnes: MID \u00a35.1m, xPts 7.00, GW18 FDR 3.0.",
-      "priority": 0.184
+      "element": 597,
+      "name": "Suzuki",
+      "reason": "Replacement for Tzolakis: GKP \u00a35.1m, xPts 4.20, GW19 FDR 3.0.",
+      "priority": 0.194
     },
     {
       "action": "transfer_in",
-      "element": 53,
-      "name": "Manzambi",
-      "reason": "Replacement for Barnes: MID \u00a36.3m, xPts 6.60, GW18 FDR 4.0.",
-      "priority": 0.184
+      "element": 529,
+      "name": "Roefs",
+      "reason": "Replacement for Tzolakis: GKP \u00a34.8m, xPts 4.20, GW19 FDR 3.0.",
+      "priority": 0.194
     },
     {
       "action": "transfer_in",
-      "element": 647,
-      "name": "Osorio",
-      "reason": "Replacement for Barnes: MID \u00a35.4m, xPts 6.00, GW18 FDR 3.0.",
-      "priority": 0.184
+      "element": 166,
+      "name": "N.Jackson",
+      "reason": "Replacement for Haaland: FWD \u00a37.0m, xPts 6.00, GW19 FDR 3.0.",
+      "priority": 0.187
+    },
+    {
+      "action": "transfer_in",
+      "element": 346,
+      "name": "Calvert-Lewin",
+      "reason": "Replacement for Haaland: FWD \u00a36.6m, xPts 6.00, GW19 FDR 3.0.",
+      "priority": 0.187
+    },
+    {
+      "action": "transfer_in",
+      "element": 106,
+      "name": "Thiago",
+      "reason": "Replacement for Haaland: FWD \u00a38.0m, xPts 5.50, GW19 FDR 2.0.",
+      "priority": 0.187
     }
   ]
 }
